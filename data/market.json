@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:38:34.782Z",
+  "updated_at": "2026-12-05T23:39:43.683Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 44145,
-      "change_pct": -12.44
+      "price": 42736,
+      "change_pct": -5.29
     },
     {
       "symbol": "ETH",
-      "price": 1351.03,
-      "change_pct": -12.87
+      "price": 1318.01,
+      "change_pct": -6.78
     },
     {
       "symbol": "SOL",
-      "price": 56.6,
-      "change_pct": -12.07
+      "price": 56.06,
+      "change_pct": -1.22
     },
     {
       "symbol": "HYPE",
-      "price": 59,
-      "change_pct": -5.4
+      "price": 58.42,
+      "change_pct": -3.89
     },
     {
       "symbol": "ZEC",
-      "price": 817.59,
-      "change_pct": -9.98
+      "price": 825.7,
+      "change_pct": -7.46
     },
     {
       "symbol": "TAO",
-      "price": 143.63,
-      "change_pct": -11.9
+      "price": 141.99,
+      "change_pct": -0.73
     },
     {
       "symbol": "SKY",
-      "price": 977.27,
-      "change_pct": -6.45
+      "price": 992.06,
+      "change_pct": 9.93
     },
     {
       "symbol": "AAVE",
-      "price": 76.3,
-      "change_pct": -11.98
+      "price": 75.53,
+      "change_pct": -1.69
     },
     {
       "symbol": "BNB",
-      "price": 428.84,
-      "change_pct": -12.93
+      "price": 421.58,
+      "change_pct": -1.51
     },
     {
       "symbol": "NEAR",
-      "price": 2.75,
-      "change_pct": -13.85
+      "price": 2.78,
+      "change_pct": -4.22
     },
     {
       "symbol": "DOGE",
-      "price": 0.044712,
-      "change_pct": -18.29
+      "price": 0.0439829,
+      "change_pct": -6.26
     },
     {
       "symbol": "SPACEX",
-      "price": 108.07,
-      "change_pct": -2.38
+      "price": 108.62,
+      "change_pct": -0.61
     }
   ],
   "earnings": {
@@ -476,6 +476,33 @@
   },
   "news": [
     {
+      "headline": "前陆军少校尼达尔·哈桑在胡德堡被行刑队处决，他在那里杀死了 13 人",
+      "summary": "美国陆军于下午 2 点通过行刑队处决了尼达尔·哈桑。美国东部时间周六在德克萨斯州胡德堡举行。最高法院驳回了他推迟执行的请求。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "datetime": 1796500430,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "网络安全股飙升，英伟达下跌，Salesforce 未能给人留下深刻印象",
+      "summary": "网络安全股持续上涨，英伟达 (Nvidia) 遭受另一轮打击，而 Salesforce 则表现不佳。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "datetime": 1796498189,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "OpenAI、Anthropic 淡化加密威胁，比特币反弹至 44,600 美元",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "datetime": 1796493360,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "由于里亚尔兑美元走弱，伊朗限制 8 家加密货币交易所的银行提款",
       "summary": "",
       "source": "CoinDesk",
@@ -639,7 +666,7 @@
     },
     {
       "headline": "FinCEN 将 MEXC 转账禁令推迟 30 天，交易所寻求解决方案",
-      "summary": "美国财政部限制涉及 MEXC 转让的命令现将于 2027 年 1 月 9 日生效，所有其他条款保持不变。",
+      "summary": "美国财政部限制涉及 MEXC 转让的命令将于 2027 年 1 月 9 日生效，所有其他条款保持不变。",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "datetime": 1796420913,
@@ -711,38 +738,11 @@
     },
     {
       "headline": "由于 OpenAI 增长的担忧，人工智能股票下跌。另外，Salesforce 上的最新信息",
-      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；下午交易最后一小时的可行更新。",
+      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；及时发布可操作的下午更新，正好赶上交易的最后一个小时。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
       "datetime": 1796413761,
       "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "政府关闭威胁可能会破坏假期旅行",
-      "summary": "根据 Morning Consult 的一项调查，超过一半有假期旅行计划的美国人表示，如果政府关门，他们将改变或取消这些计划。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "datetime": 1796409452,
-      "category": "business",
-      "related": ""
-    },
-    {
-      "headline": "又经历了残酷的一周后，吉姆·克莱默 (Jim Cramer) 对 Nvidia 的看法",
-      "summary": "投资俱乐部在每个工作日上午 10:20（东部时间）举行“晨会”。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
-      "datetime": 1796407792,
-      "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "CFTC 对预测市场进行公共利益测试",
-      "summary": "这项规则出台之际，美国参议院正在提名将恢复 SEC 和 CFTC 两党代表权的候选人。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1796406529,
-      "category": "crypto",
       "related": ""
     }
   ],
@@ -766,6 +766,11 @@
       "company": "Anthropic",
       "news": [
         {
+          "headline": "OpenAI、Anthropic 淡化加密威胁，比特币反弹至 44,600 美元",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "datetime": 1796493360
+        },
+        {
           "headline": "随着加密货币崩溃的继续，比特币的一切都将被毁灭",
           "url": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
           "datetime": 1796484875
@@ -774,17 +779,17 @@
           "headline": "Anthropic 加入纳斯达克 100 指数，为被动基金购买铺平道路",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
           "datetime": 1796358216
-        },
-        {
-          "headline": "顾问的加密货币：加密货币市场的定价比华尔街早",
-          "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-          "datetime": 1796313600
         }
       ]
     },
     {
       "company": "OpenAI",
       "news": [
+        {
+          "headline": "OpenAI、Anthropic 淡化加密威胁，比特币反弹至 44,600 美元",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "datetime": 1796493360
+        },
         {
           "headline": "随着加密货币崩溃的继续，比特币的一切都将被毁灭",
           "url": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
@@ -794,11 +799,6 @@
           "headline": "由于 OpenAI 增长的担忧，人工智能股票下跌。另外，Salesforce 上的最新信息",
           "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
           "datetime": 1796413761
-        },
-        {
-          "headline": "比特币捍卫 5 万美元，因为股市忽视了英伟达困境导致的美国就业机会流失",
-          "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "datetime": 1796403777
         }
       ]
     },
@@ -827,9 +827,9 @@
     "score": 14.9,
     "level": "极度恐慌",
     "suggestion": "历史级别抄底机会，可考虑重仓建仓",
-    "daily_score": 7.5,
-    "weekly_score": 7.4,
-    "btc_price": 44130.9,
+    "daily_score": 7.3,
+    "weekly_score": 7.6,
+    "btc_price": 42802.2,
     "fear_greed": 3,
     "indicators": [
       {
@@ -848,14 +848,14 @@
       },
       {
         "name": "Funding Rate",
-        "value": 0.007813,
-        "score": 49,
+        "value": 0.002228,
+        "score": 46,
         "weight": 5,
         "group": "daily"
       },
       {
         "name": "币安 BTC 合约多空账户比",
-        "value": 3.14,
+        "value": 3.04,
         "score": 100,
         "weight": 3,
         "group": "daily"
@@ -904,8 +904,8 @@
       },
       {
         "name": "365日均线倍数",
-        "value": 0.59,
-        "score": 6,
+        "value": 0.58,
+        "score": 5,
         "weight": 6,
         "group": "weekly"
       },
@@ -918,15 +918,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 25.3,
-        "score": 9,
+        "value": 24.7,
+        "score": 8,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": 113.1,
-        "score": 76,
+        "value": 137.4,
+        "score": 83,
         "weight": 4,
         "group": "weekly"
       }
@@ -1044,8 +1044,8 @@
         "text": "Fear is as high as I've ever seen it, as we contend with the Silicon Gods. If it helps, personally I'm more exposed with less dry powder than I'd like, so I've taken this on the chin. But I'm also not selling. The only way out is through, in times like these you have to believe.",
         "url": "https://x.com/cburniske/status/2128998893891526771",
         "time": "Fri Dec 04 23:44:25 +0000 2026",
-        "likes": 1876,
-        "retweets": 111
+        "likes": 1918,
+        "retweets": 112
       },
       {
         "text": "The bear market bosses always get bigger, and with each one that we defeat, we get stronger.",
@@ -1058,7 +1058,7 @@
         "text": "In 2017 a wise man told me: “When you think it’s over, it’ll just be getting started.”\n\nI think we’ll reflect upon 2026 as such a period for blockchains.",
         "url": "https://x.com/cburniske/status/2109304969421840737",
         "time": "Sun Oct 11 15:27:48 +0000 2026",
-        "likes": 2125,
+        "likes": 2126,
         "retweets": 203
       }
     ],
@@ -1067,21 +1067,21 @@
         "text": "base case:\n\nbitcoin adds a safe signature option (likely shrincs) and activates it in the next year or so (unless a bigger threat emerges and forces a rushed fork)\n\n- everyone who's not dead, hasn't lost their keys, and cares enough moves to the new addresses. that takes maybe",
         "url": "https://x.com/QwQiao/status/2129238843517714630",
         "time": "Sat Dec 05 15:37:54 +0000 2026",
-        "likes": 231,
-        "retweets": 23
+        "likes": 340,
+        "retweets": 27
       },
       {
         "text": "no sugarcoating, but the upcoming bitcoin consensus war which will last at least couple years will be 10x messier than the 2017 civil war, because \n\n- what’s at stake ($ amount stored in the network) is 10x higher,\n- with 10x more parameters to debate over (what to do with",
         "url": "https://x.com/QwQiao/status/2128840401213698277",
         "time": "Fri Dec 04 13:14:38 +0000 2026",
-        "likes": 454,
+        "likes": 457,
         "retweets": 25
       },
       {
         "text": "zecbtc is up 40% on the day holy wow\n\nas far as i can remember the last time an alt ran this hard against a falling btc was 2017, when eth emerged as the first genuinely interesting project since btc, while btc was headed to the climax of the block size war\n\nalmost the same setup",
         "url": "https://x.com/QwQiao/status/2128628175483658257",
         "time": "Thu Dec 03 23:11:19 +0000 2026",
-        "likes": 544,
+        "likes": 546,
         "retweets": 30
       },
       {
@@ -1104,36 +1104,36 @@
         "text": "\"Déjà FUD\" https://t.co/r35vAuA39P",
         "url": "https://x.com/saylor/status/2129236686974718114",
         "time": "Sat Dec 05 15:29:20 +0000 2026",
-        "likes": 11121,
-        "retweets": 1539
+        "likes": 19807,
+        "retweets": 2875
       },
       {
         "text": "Not your keys, not your coins. Dormancy is not proof of loss. On Bitcoin, keys let you exercise your property rights. A post-quantum upgrade should let keyholders carry those rights forward, not turn lost keys into a windfall for thieves.",
         "url": "https://x.com/saylor/status/2128913392484393348",
         "time": "Fri Dec 04 18:04:40 +0000 2026",
-        "likes": 3723,
-        "retweets": 228
+        "likes": 3898,
+        "retweets": 238
       },
       {
         "text": "Bitcoin’s quantum leap will harden the network and reinforce its scarcity. I expect Bitcoin to phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins permanently out of circulation.",
         "url": "https://x.com/saylor/status/2128846447642812588",
         "time": "Fri Dec 04 13:38:39 +0000 2026",
-        "likes": 25469,
-        "retweets": 2079
+        "likes": 26212,
+        "retweets": 2126
       },
       {
         "text": "Read the NSA's actual words, not the headlines. Bill Miller IV defended Bitcoin security on Power Lunch this afternoon. https://t.co/abwBjoE0FT",
         "url": "https://x.com/saylor/status/2128597000304144707",
         "time": "Thu Dec 03 21:07:26 +0000 2026",
-        "likes": 9567,
-        "retweets": 1406
+        "likes": 9645,
+        "retweets": 1420
       },
       {
         "text": "Prepared, not panicked. https://t.co/vfMbq6V0uh",
         "url": "https://x.com/saylor/status/2128567013689938353",
         "time": "Thu Dec 03 19:08:17 +0000 2026",
-        "likes": 12901,
-        "retweets": 906
+        "likes": 12933,
+        "retweets": 913
       }
     ],
     "viktorfischer": [
@@ -1177,37 +1177,55 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "Rivian Set a Delivery Record, and It’s Only Going to Get Better",
-        "url": "https://finnhub.io/api/news?id=d142a80326ac9ee03fc374a9d7ba7075c7b9faca9635341096b1a6f5363570f6",
-        "datetime": 1796485802,
+        "headline": "Nvidia faces major governance and financial transparency risk",
+        "url": "https://finnhub.io/api/news?id=751d4caeb6c70c5c9181b9122ca2be554434281e1baf55fa5f4f7ab00e124c1c",
+        "datetime": 1796507493,
         "source": "Yahoo"
       },
       {
-        "headline": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
-        "url": "https://finnhub.io/api/news?id=7c5eed9743eec4ad0f8c6cb0ae80b32a01a92ef2d631a945377001735580b4f6",
-        "datetime": 1796485712,
+        "headline": "Better AI Stock: Anthropic vs. Nvidia",
+        "url": "https://finnhub.io/api/news?id=4bc4758d3c8973457298d14f9651c66b4867598f5609d12c58ed4d17b8765f69",
+        "datetime": 1796506202,
         "source": "Yahoo"
       },
       {
-        "headline": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
-        "url": "https://finnhub.io/api/news?id=fd41272949d630563c6dcb73f369d62539d0199a35912547af102efa71419e5c",
-        "datetime": 1796484993,
+        "headline": "Lucid’s Deliveries Slipped. Gravity Gave Investors an Intriguing Silver Lining.",
+        "url": "https://finnhub.io/api/news?id=f4eebf4df98ddc40872f12cbe198b2b663f9db08ec8d7e100d9f041e8a24d7b5",
+        "datetime": 1796505902,
         "source": "Yahoo"
       },
       {
-        "headline": "This Tech Stock Looks Like a Bargain as Investors Overestimate AI Risks",
-        "url": "https://finnhub.io/api/news?id=dd674fc96807aaa3bb96afb67c0d45254401b4f136f974101d449749025867e4",
-        "datetime": 1796484662,
+        "headline": "SpaceX’s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
+        "url": "https://finnhub.io/api/news?id=60f442abd70e864e49dd6b97ba7e4f165faa61a350c015c770c569eb01535312",
+        "datetime": 1796504702,
         "source": "Yahoo"
       },
       {
-        "headline": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
-        "url": "https://finnhub.io/api/news?id=614203a7c12ac0dd7c49b147e23f49d7cc06399dcabc10a222c54c7ec2bdb897",
-        "datetime": 1796483762,
+        "headline": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
+        "url": "https://finnhub.io/api/news?id=1d6629614b3344e4d0a1de140f85410418abfe0a85cde0556275d481393f2344",
+        "datetime": 1796503802,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
+      {
+        "headline": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be “Run by Monkeys”",
+        "url": "https://finnhub.io/api/news?id=406aa12e38cb8167025bca40d65da0db5727d2c9ada435b904e1cf05fc03568f",
+        "datetime": 1796494627,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+        "url": "https://finnhub.io/api/news?id=5cdcc22c78b3899b7d267b9e8a8035ca00453c2b0b580796aaec06a6da5b93cb",
+        "datetime": 1796486462,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+        "url": "https://finnhub.io/api/news?id=2eff15552848b77a330bf28de5511a33620c6818ddafd508c47f3e415b0856bf",
+        "datetime": 1796486208,
+        "source": "Yahoo"
+      },
       {
         "headline": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
         "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
@@ -1219,55 +1237,37 @@
         "url": "https://finnhub.io/api/news?id=4d7a76c19fb4e1f365f1b10da13b508aae99bfdaf3788d5bd0d5848d4e4af3a9",
         "datetime": 1796479200,
         "source": "Yahoo"
-      },
-      {
-        "headline": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
-        "url": "https://finnhub.io/api/news?id=e6e7c30f059b056755bff3cb8e8fea6232980e141f61786b50dbff7fd8b82b1a",
-        "datetime": 1796477774,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
-        "url": "https://finnhub.io/api/news?id=614330f4e1d2055d7c0f83dc8f158c3aba70fe7046cb3577d3e899795fe91c32",
-        "datetime": 1796474292,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "Alphabet Inc-CL C (NASDAQ:GOOG): A Growth-at-a-Reasonable-Price Candidate",
-        "url": "https://finnhub.io/api/news?id=18891d7f0a7e20e1bea56e8726759861bf86b77b1570c5e287f58ae9c47904fa",
-        "datetime": 1796469052,
-        "source": "ChartMill"
       }
     ],
     "TSLA": [
       {
-        "headline": "Tesla’s Fremont Optimus Line Is “Installed & Commissioned” at 1 Million a Year. But There’s a Price",
-        "url": "https://finnhub.io/api/news?id=fbd8b05235894eba59e27351d9e573395c2f4562a84e25e903b71bf34369ac2d",
-        "datetime": 1796484244,
+        "headline": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is “Still Not Enough.” Time to Buy?",
+        "url": "https://finnhub.io/api/news?id=a79cbc48e08a734ea20ba575cc51f4c0a6b23a45cb102211d23e8bf9107329f3",
+        "datetime": 1796502124,
         "source": "Yahoo"
       },
       {
-        "headline": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-        "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
-        "datetime": 1796482265,
+        "headline": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner",
+        "url": "https://finnhub.io/api/news?id=326642e3200b430f707f4f95bd83601da7d4c1d69fe26546f5047352e048408e",
+        "datetime": 1796493902,
         "source": "Yahoo"
       },
       {
-        "headline": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
-        "url": "https://finnhub.io/api/news?id=58c9d1858bd6ccdd2f66ec026e7557284a18b258759f963d32c1fa6fde423a02",
-        "datetime": 1796481226,
+        "headline": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
+        "url": "https://finnhub.io/api/news?id=00357dfb41f8805c29ae235192f61858ba10ea06afb8af0544ef8b70bd346536",
+        "datetime": 1796492256,
         "source": "Yahoo"
       },
       {
-        "headline": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
-        "url": "https://finnhub.io/api/news?id=e6e7c30f059b056755bff3cb8e8fea6232980e141f61786b50dbff7fd8b82b1a",
-        "datetime": 1796477774,
+        "headline": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
+        "url": "https://finnhub.io/api/news?id=297e51b5b4706cec2cd386ffe93c18397bf49b737a5958be053e8da18a9a0ee9",
+        "datetime": 1796492118,
         "source": "Yahoo"
       },
       {
-        "headline": "I’m morally opposed to Jensen Huang and Elon Musk — but I invest in their stocks because I like money. Am I a hypocrite?",
-        "url": "https://finnhub.io/api/news?id=7a78f09ef2d89894cce939acfbdb52d7d23cbb51293ba8bcb71daa9863fa8812",
-        "datetime": 1796477400,
+        "headline": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+        "url": "https://finnhub.io/api/news?id=2eff15552848b77a330bf28de5511a33620c6818ddafd508c47f3e415b0856bf",
+        "datetime": 1796486208,
         "source": "Yahoo"
       }
     ],
@@ -1337,6 +1337,12 @@
     ],
     "BTC": [
       {
+        "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+        "datetime": 1796493360,
+        "source": "CoinDesk"
+      },
+      {
         "headline": "It's all coming undone in bitcoin as the cryptographic crash continues",
         "url": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
         "datetime": 1796484875,
@@ -1358,12 +1364,6 @@
         "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
         "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
         "datetime": 1796434383,
-        "source": "CoinDesk"
-      },
-      {
-        "headline": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-        "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-        "datetime": 1796428774,
         "source": "CoinDesk"
       }
     ],
