@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-18T19:24:04.090Z",
+  "updated_at": "2026-12-18T23:15:46.859Z",
   "stocks": [
     {
       "symbol": "VOO",
-      "price": 669.41,
-      "change_pct": 1.28
+      "price": 670.7,
+      "change_pct": 1.48
     },
     {
       "symbol": "QQQ",
-      "price": 675.73,
-      "change_pct": 1.25
+      "price": 677.9,
+      "change_pct": 1.57
     },
     {
       "symbol": "QQQM",
-      "price": 278.3,
-      "change_pct": 1.26
+      "price": 279.05,
+      "change_pct": 1.53
     },
     {
       "symbol": "NVDA",
-      "price": 138.79,
-      "change_pct": 0.74
+      "price": 141.22,
+      "change_pct": 2.5
     },
     {
       "symbol": "TSLA",
-      "price": 388.82,
-      "change_pct": 3.4
+      "price": 393.33,
+      "change_pct": 4.6
     },
     {
       "symbol": "GOOG",
-      "price": 278.47,
-      "change_pct": 1.16
+      "price": 278.61,
+      "change_pct": 1.21
     },
     {
       "symbol": "RKLB",
-      "price": 58.77,
-      "change_pct": 3.56
+      "price": 59.93,
+      "change_pct": 5.6
     },
     {
       "symbol": "CRCL",
-      "price": 45.55,
-      "change_pct": 1.54
+      "price": 45.58,
+      "change_pct": 1.6
     },
     {
       "symbol": "PLTR",
-      "price": 204.03,
-      "change_pct": 4.74
+      "price": 204.26,
+      "change_pct": 4.86
     },
     {
       "symbol": "MSTR",
-      "price": 58.71,
-      "change_pct": -0.15
+      "price": 59.15,
+      "change_pct": 0.6
     },
     {
       "symbol": "GLD",
-      "price": 334.47,
-      "change_pct": -1.39
+      "price": 333.99,
+      "change_pct": -1.53
     },
     {
       "symbol": "LKNCY",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 45725,
-      "change_pct": -0.81
+      "price": 45692,
+      "change_pct": 0.63
     },
     {
       "symbol": "ETH",
-      "price": 1495.94,
-      "change_pct": 0.45
+      "price": 1517.95,
+      "change_pct": 3.79
     },
     {
       "symbol": "SOL",
-      "price": 57.68,
-      "change_pct": -0.47
+      "price": 57.61,
+      "change_pct": 1.2
     },
     {
       "symbol": "HYPE",
-      "price": 65.29,
-      "change_pct": -0.11
+      "price": 66.68,
+      "change_pct": 4.88
     },
     {
       "symbol": "ZEC",
-      "price": 658.65,
-      "change_pct": -3.67
+      "price": 674.59,
+      "change_pct": 1.25
     },
     {
       "symbol": "TAO",
-      "price": 162.35,
-      "change_pct": -0.89
+      "price": 164.16,
+      "change_pct": 1.69
     },
     {
       "symbol": "SKY",
-      "price": 1049.84,
-      "change_pct": 4.06
+      "price": 1043.21,
+      "change_pct": -3.86
     },
     {
       "symbol": "AAVE",
-      "price": 94.71,
-      "change_pct": 0.73
+      "price": 96.71,
+      "change_pct": 3.85
     },
     {
       "symbol": "BNB",
-      "price": 443.5,
-      "change_pct": -0.19
+      "price": 442.09,
+      "change_pct": 0.37
     },
     {
       "symbol": "NEAR",
       "price": 2.34,
-      "change_pct": 0.05
+      "change_pct": 2.25
     },
     {
       "symbol": "DOGE",
-      "price": 0.04750011,
-      "change_pct": 0.03
+      "price": 0.04779264,
+      "change_pct": 2.97
     },
     {
       "symbol": "SPACEX",
-      "price": 125.22,
-      "change_pct": 0.18
+      "price": 127.56,
+      "change_pct": 2.21
     }
   ],
   "earnings": {
@@ -475,6 +475,78 @@
   },
   "news": [
     {
+      "headline": "欧盟制裁后币安限制 KuCoin 交易",
+      "summary": "该加密货币交易所警告称，涉及受制裁实体的尝试交易可能会引发合规审查和钱包限制。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797631548,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "Bittensor 升级为带有紧急“终止开关”的抗量子签名",
+      "summary": "这个去中心化的人工智能网络表示，它已经确保其核心基础设施免受量子威胁，而无需 TAO 持有者迁移钱包。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797629481,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "德克萨斯州对比特币矿工、人工智能数据中心采用新的电网费用",
+      "summary": "尽管遭到特朗普家族支持的矿业公司美国比特币的反对，但这些规定可能会推高大型电力用户的电费。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797628162,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "法国议会通过2027年预算，不征收稳定币互换税",
+      "summary": "另一项法案将对某些稳定币的掉期收益征税，并且如果自我托管持有量超过 50,000 欧元，则需要进行钱包报告。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797626941,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "SEC 工作人员对 Bullish 和 Equinit 股票代币化给予救济",
+      "summary": "该决定标志着本周第二次涉及代币化证券的监管救济，此前资产管理公司 WisdomTree 也采取了类似举措。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797626523,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "另一家热门 IPO 快速跻身纳斯达克 100 指数——此外，美光科技在人工智能食物链中向上游移动",
+      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；下午交易最后一小时的可行更新。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "datetime": 1797622291,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "看涨，Equinit 计划将传统股票全天候转换为数字股票",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "datetime": 1797620953,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "Coinbase 聘请前 Deribit 首席执行官 Luuk Strijers 领导交易所业务重组",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "datetime": 1797620557,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "银行股在遭受惨重抛售后显示出复苏的迹象。发生了什么——接下来会发生什么",
       "summary": "银行股已经见底了吗？人们只能希望。",
       "source": "CNBC",
@@ -671,78 +743,6 @@
       "datetime": 1797591797,
       "category": "crypto",
       "related": ""
-    },
-    {
-      "headline": "实时更新：比特币跌至 44,000 美元，科技股占据周四大部分涨幅",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "datetime": 1797590266,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "比特币开发商推出“Waystone”以保护比特币免受量子盗窃",
-      "summary": "修订后的提案将使比特币用户能够更好地控制如何保护自己的资金免受未来量子计算攻击。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797587659,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "随着全球紧缩政策的加剧，日本央行将利率提高至 31 年来的高点。比特币几乎没有变化。",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "datetime": 1797580330,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "随着比特币跌破 4.5 万美元，以太坊从 USDT 手中夺回第二位",
-      "summary": "随着社交媒体乐观情绪达到五个月高点以及 ETH ETF 资金流入反弹，以太币重新夺回第二大加密货币的地位。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797578655,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "比特币开发商推出“Waystone”来防范量子计算机",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "datetime": 1797571856,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "加密货币公司为以太坊量子升级提供了灵活性",
-      "summary": "加密货币公司警告说，以太坊开发人员选择支持的抗量子签名方案可能会产生监管合规性和成本影响。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797569026,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "Coinbase 与 OKX 一起在澳大利亚提供零售永续期货",
-      "summary": "此次推出加剧了加密货币交易所之间的竞争，这些交易所竞相成为澳大利亚和全球的“万能交易所”。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797558314,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "Block 同意因 Cash App 反洗钱失败而被处以 9.64 亿美元的罚款",
-      "summary": "检察官表示，尽管布洛克知道犯罪分子正在利用该平台，但未能充分解决与比特币交易相关的洗钱风险。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797553082,
-      "category": "crypto",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -786,12 +786,12 @@
     }
   ],
   "btc_score": {
-    "score": 42.7,
+    "score": 42.8,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
     "daily_score": 13.8,
-    "weekly_score": 28.9,
-    "btc_price": 45778.9,
+    "weekly_score": 29,
+    "btc_price": 45729.8,
     "fear_greed": 5,
     "indicators": [
       {
@@ -887,8 +887,8 @@
       },
       {
         "name": "成交量变化",
-        "value": -43.3,
-        "score": 33,
+        "value": -34.8,
+        "score": 35,
         "weight": 4,
         "group": "weekly"
       }
@@ -1003,7 +1003,7 @@
         "text": "Uncertainty is cheap, certainty is expensive.",
         "url": "https://x.com/cburniske/status/2133671698755170353",
         "time": "Thu Dec 17 21:12:29 +0000 2026",
-        "likes": 743,
+        "likes": 755,
         "retweets": 73
       },
       {
@@ -1017,7 +1017,7 @@
         "text": "While the PQAI scares are assumed to be a negative for crypto, we'll look back on them as a major coming of age moment for our industry. Once again we have hard problems to solve, which are relevant to all of society, and it's galvanizing great work from our best builders.",
         "url": "https://x.com/cburniske/status/2133323487226040432",
         "time": "Wed Dec 16 22:08:49 +0000 2026",
-        "likes": 1188,
+        "likes": 1190,
         "retweets": 171
       },
       {
@@ -1040,7 +1040,7 @@
         "text": "13000+ rare diseases. about 4 in 5 have no approved drug that treats the cause. so i built https://t.co/JIguGnAH12, a free map of existing drugs that could be repurposed for each one of these rare diseases.\n\nhow it works:\n\n- ai read 1,360,000+ papers on pubmed and joined up 25 https://t.co/wbjXntPars",
         "url": "https://x.com/QwQiao/status/2133921457566572544",
         "time": "Fri Dec 18 13:44:56 +0000 2026",
-        "likes": 203,
+        "likes": 214,
         "retweets": 16
       },
       {
@@ -1077,36 +1077,36 @@
         "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
         "url": "https://x.com/saylor/status/2133578529522769931",
         "time": "Thu Dec 17 15:02:16 +0000 2026",
-        "likes": 4495,
-        "retweets": 451
+        "likes": 4610,
+        "retweets": 464
       },
       {
         "text": "The sky is not falling, Laura. https://t.co/HD3rHhzoGv",
         "url": "https://x.com/saylor/status/2133190497514754405",
         "time": "Wed Dec 16 13:20:22 +0000 2026",
-        "likes": 6743,
-        "retweets": 715
+        "likes": 6751,
+        "retweets": 718
       },
       {
         "text": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
         "url": "https://x.com/saylor/status/2132908607687872788",
         "time": "Tue Dec 15 18:40:14 +0000 2026",
-        "likes": 10644,
-        "retweets": 1349
+        "likes": 10717,
+        "retweets": 1364
       },
       {
         "text": "Bitcoin is on sale. https://t.co/90X0MPqSzP",
         "url": "https://x.com/saylor/status/2132826476613419419",
         "time": "Tue Dec 15 13:13:52 +0000 2026",
-        "likes": 11231,
-        "retweets": 1031
+        "likes": 11236,
+        "retweets": 1034
       },
       {
         "text": "Proof of conviction. https://t.co/u3BLaWsFgc",
         "url": "https://x.com/saylor/status/2132556639240888677",
         "time": "Mon Dec 14 19:21:38 +0000 2026",
-        "likes": 6744,
-        "retweets": 566
+        "likes": 6750,
+        "retweets": 567
       }
     ],
     "viktorfischer": [
@@ -1150,97 +1150,97 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.",
-        "url": "https://finnhub.io/api/news?id=d672c6881f71cf347bfdee82d5f57aac1d4214ad140af482eaf224e1b2dd8408",
-        "datetime": 1797616262,
+        "headline": "Darden Restaurants, Inc. Q2 2027 Earnings Call Summary",
+        "url": "https://finnhub.io/api/news?id=5d58b488db980562b3575f2bbd4c5a774219f9a8442b1355e14f751fb5b5e115",
+        "datetime": 1797630291,
         "source": "Yahoo"
       },
       {
-        "headline": "Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation",
-        "url": "https://finnhub.io/api/news?id=aa4119aa41a64fb505e9032db95a63b425247389b5e0299182e8db76695a0e68",
-        "datetime": 1797616260,
+        "headline": "CSP Inc. Q4 2026 Earnings Call Summary",
+        "url": "https://finnhub.io/api/news?id=060fe52ee943e1d73e0da5991237027f1cc755be4a5fb6e4e661bdec23d6af39",
+        "datetime": 1797630288,
         "source": "Yahoo"
       },
       {
-        "headline": "U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming",
-        "url": "https://finnhub.io/api/news?id=b1f5fd060de95732095f30cdbcd49672dfd8953f4864d5c558e6d5f0869ba884",
-        "datetime": 1797615613,
+        "headline": "Winnebago Industries, Inc. Q1 2027 Earnings Call Summary",
+        "url": "https://finnhub.io/api/news?id=f75db32e66f218ad4acbc5e40904085ad19437490593b0acb0eeafa26250a9a7",
+        "datetime": 1797630274,
         "source": "Yahoo"
       },
       {
-        "headline": "It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?",
-        "url": "https://finnhub.io/api/news?id=797996e6c0a04b9d95937da4b2347f6639299fee9934b9c6a649dbeaec9db819",
-        "datetime": 1797615301,
+        "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+        "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c",
+        "datetime": 1797630118,
         "source": "Yahoo"
       },
       {
-        "headline": "Nvidia board says it had to bring Jensen Huang back, NYT reports",
-        "url": "https://finnhub.io/api/news?id=95383397a607db263d74490893f2e009bd03925694bf479734b4a4bf0bea8856",
-        "datetime": 1797615103,
+        "headline": "S&P 500 Posts Weekly Gain as Consumer Sentiment Improves",
+        "url": "https://finnhub.io/api/news?id=57bbba9a4d7e3ba5ebf940ef93219e9ac7719c603139d7b03c0fb733029a97c0",
+        "datetime": 1797630000,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
       {
-        "headline": "Google reverses major AI policy in $1 billion settlement",
-        "url": "https://finnhub.io/api/news?id=ea042eb66b7f242f3306897049378e8f8dcbbe8416ecab4e3dac7c31e28db702",
-        "datetime": 1797615180,
+        "headline": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=cce43c0a397be884bf0dab144d96d9a4260577c067e21c044551d570224503fc",
+        "datetime": 1797630600,
         "source": "Yahoo"
       },
       {
-        "headline": "Why Call Centers Are the New AI Trade",
-        "url": "https://finnhub.io/api/news?id=1ce110d4fa350cff09ef7de88ebf170a427f54d06d0d01ed8e21f82e5826f239",
-        "datetime": 1797614820,
+        "headline": "Anthropic is helping pay a Bitcoin miner's interest bill",
+        "url": "https://finnhub.io/api/news?id=3d8bbf4cd4a8a9c8f5e73b3a7a0e761fd635d53220c41fefa9ee0d2c45717aa7",
+        "datetime": 1797629400,
         "source": "Yahoo"
       },
       {
-        "headline": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
-        "url": "https://finnhub.io/api/news?id=a1ebcf3209624f82eef4a405ef06bbac08c69335ea27d9ec8e054854ac531071",
-        "datetime": 1797613973,
+        "headline": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
+        "url": "https://finnhub.io/api/news?id=b74b6d7ee6a8c06e61ab8ce7001a1f9c5099259247e9d7f4b3943035370e7aac",
+        "datetime": 1797628363,
         "source": "Yahoo"
       },
       {
-        "headline": "Alphabet Stock: What Is Behind Thursday's Move?",
-        "url": "https://finnhub.io/api/news?id=eeab462303e0d33f8b59f71074caf075f73cb0fdd6cdd88bac17f24ebe03cc67",
-        "datetime": 1797613412,
+        "headline": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=ef5ca8321480a69e733f1f6abf1c959f6c1fde0f1ded482888ec4cca79bbcb24",
+        "datetime": 1797627420,
         "source": "Yahoo"
       },
       {
-        "headline": "We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut.",
-        "url": "https://finnhub.io/api/news?id=53a9ee26ab506aefb7cf70dd5c271660a4d5dc0ed5a721697b6ffa97c6a5789f",
-        "datetime": 1797612360,
+        "headline": "Sector Update: Tech Stocks Rise Late Afternoon",
+        "url": "https://finnhub.io/api/news?id=05d294d4347e9bb8f122f1f89aa645347b70b155c7d0749c3ff269dc84b0d3b3",
+        "datetime": 1797626926,
         "source": "Yahoo"
       }
     ],
     "TSLA": [
       {
-        "headline": "DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns",
-        "url": "https://finnhub.io/api/news?id=6ceb733428bc00e548d3c23be0d556707bc920571abb8c6b813e596815bb410c",
-        "datetime": 1797615600,
+        "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+        "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c",
+        "datetime": 1797630118,
         "source": "Yahoo"
       },
       {
-        "headline": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids",
-        "url": "https://finnhub.io/api/news?id=ba4b0ac4d3aac6f3a39cf6fe691458c4035c2ce0b77d7c691060060bb58f9b82",
-        "datetime": 1797613339,
+        "headline": "Australia Electric Vehicle Charging Infrastructure Market Forecast to Grow from AUD 640 Million (2025) to AUD 2.37 Billion by 2035, Profiling Tesla, Ampol, Chargefox & 6 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=39554ab162ddd91a25fd7439cb41b9cde8a3eef9a7d7fb765e5fdf254acea13a",
+        "datetime": 1797629760,
         "source": "Yahoo"
       },
       {
-        "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.",
-        "url": "https://finnhub.io/api/news?id=b43cf7762b2436a6c3d79aa89d86d0f022b9105bd01e790067e654f8e07c2f06",
-        "datetime": 1797611851,
+        "headline": "Middle East and Africa Electric Vehicle Market Forecast to Grow from $4 Billion (2025) to $18 Billion by 2035, Profiling Tesla, BYD, Nissan & 6 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=b9240dc39be20833eaadbf98177fcdb444d06ed1c8d5ee70988eb0fe3dd019a4",
+        "datetime": 1797629700,
         "source": "Yahoo"
       },
       {
-        "headline": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
-        "url": "https://finnhub.io/api/news?id=16115fbf00e24e18dfaa1eecb15520f63a3f12e5fdcffc7066cdee03fbc00ae3",
-        "datetime": 1797609608,
+        "headline": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”",
+        "url": "https://finnhub.io/api/news?id=75e6367cdadc5ce605c88695ebd27e006162570b79968644b191c2fc26dfe07c",
+        "datetime": 1797624488,
         "source": "Yahoo"
       },
       {
-        "headline": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
-        "url": "https://finnhub.io/api/news?id=2a820cf03fabef3073c8f87c96c2f14408d273fb33947b019364be6b8dc4c611",
-        "datetime": 1797608983,
+        "headline": "Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?",
+        "url": "https://finnhub.io/api/news?id=f04843e0f68762fe589b341cea6739180bfeebf095f17fcf549daae25383742f",
+        "datetime": 1797623777,
         "source": "Yahoo"
       }
     ],
@@ -1310,6 +1310,12 @@
     ],
     "BTC": [
       {
+        "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+        "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1797628162,
+        "source": "Cointelegraph"
+      },
+      {
         "headline": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
         "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1797615644,
@@ -1332,12 +1338,6 @@
         "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
         "datetime": 1797590266,
         "source": "CoinDesk"
-      },
-      {
-        "headline": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-        "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1797587659,
-        "source": "Cointelegraph"
       }
     ],
     "ETH": [
@@ -1427,7 +1427,14 @@
       }
     ],
     "HYPE": [],
-    "TAO": [],
+    "TAO": [
+      {
+        "headline": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+        "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1797629481,
+        "source": "Cointelegraph"
+      }
+    ],
     "NEAR": [
       {
         "headline": "2026 was the year NEAR delivered, with huge growth across NEAR Intents and NEAR Al.\n\nFor a short summary of what was shipped, see below. For the full report with all the details, click here:",
