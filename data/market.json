@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:39:49.289Z",
+  "updated_at": "2026-12-18T01:07:01.502Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 45910,
-      "change_pct": 4.38
+      "price": 45208,
+      "change_pct": 1.3
     },
     {
       "symbol": "ETH",
-      "price": 1491.24,
-      "change_pct": 10.35
+      "price": 1451.63,
+      "change_pct": 5.35
     },
     {
       "symbol": "SOL",
-      "price": 57.87,
-      "change_pct": 6.97
+      "price": 56.44,
+      "change_pct": 3.26
     },
     {
       "symbol": "HYPE",
-      "price": 63.96,
-      "change_pct": 2.47
+      "price": 62.84,
+      "change_pct": -3.46
     },
     {
       "symbol": "ZEC",
-      "price": 674.99,
-      "change_pct": 7.39
+      "price": 661.9,
+      "change_pct": 1.33
     },
     {
       "symbol": "TAO",
-      "price": 163.42,
-      "change_pct": 9.99
+      "price": 161.23,
+      "change_pct": 5.96
     },
     {
       "symbol": "SKY",
-      "price": 1090.62,
-      "change_pct": 15.79
+      "price": 1068.37,
+      "change_pct": 12.11
     },
     {
       "symbol": "AAVE",
-      "price": 94.13,
-      "change_pct": 10.63
+      "price": 92.43,
+      "change_pct": 5.09
     },
     {
       "symbol": "BNB",
-      "price": 444.88,
-      "change_pct": 4.11
+      "price": 438.87,
+      "change_pct": 1.39
     },
     {
       "symbol": "NEAR",
-      "price": 2.3,
-      "change_pct": 3.34
+      "price": 2.26,
+      "change_pct": 0.24
     },
     {
       "symbol": "DOGE",
-      "price": 0.04710939,
-      "change_pct": 8.09
+      "price": 0.04629258,
+      "change_pct": 4.17
     },
     {
       "symbol": "SPACEX",
-      "price": 125.15,
-      "change_pct": 2.83
+      "price": 124.74,
+      "change_pct": 2.17
     }
   ],
   "earnings": {
@@ -475,6 +475,51 @@
   },
   "news": [
     {
+      "headline": "Block 同意因 Cash App 反洗钱失败而被处以 9.64 亿美元的罚款",
+      "summary": "检察官表示，尽管布洛克知道犯罪分子正在利用该平台，但未能充分解决与比特币交易相关的洗钱风险。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797553082,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "吉姆·克莱默表示，华尔街最担心的事情并未成为现实，股市飙升",
+      "summary": "CNBC 的吉姆·克莱默 (Jim Cramer) 表示，周四的市场上涨主要是因为没有坏消息，而不是积极的事态发展。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "datetime": 1797549350,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "朝鲜黑客斩获创纪录的 80 亿美元，人工智能 IPO 可能冲击加密货币：亚洲快报",
+      "summary": "朝鲜黑客今年窃取了近 80 亿美元的加密货币。 Bybit 首席执行官表示，DeepSeek 和 Open AI 的 IPO 可能会在未来六个月内吸引来自加密货币的投资。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797544948,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "Cash App 开发商 Block 支付 10 亿美元以解决违反银行保密法的问题",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "datetime": 1797544022,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "Base 与 Coinbase、Ledger 和 Uniswap 组建量子安全小组",
+      "summary": "以太坊第 2 层网络的目标是在 2027 年第一季度推出抗量子账户，由 33 个创始成员协调技术升级。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1797543848,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "美光科技的盈利表现出色，收入增长了四倍多",
       "summary": "由于人工智能需求和内存价格上涨，美光正处于增长激增之中。",
       "source": "CNBC",
@@ -489,6 +534,15 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "datetime": 1797540943,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "瑞银以新基金加入稳定币储备竞赛，计划在 2027 年发行代币化股票",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "datetime": 1797540273,
       "category": "crypto",
       "related": ""
     },
@@ -619,7 +673,7 @@
       "related": ""
     },
     {
-      "headline": "嘉信理财 (Charles Schwab) 表示 Thinkorswim 中断是由于网络安全审查期间发现的可疑活动造成的",
+      "headline": "查尔斯·施瓦布 (Charles Schwab) 表示 Thinkorswim 中断是由于网络安全审查期间发现的可疑活动造成的",
       "summary": "施瓦布表示，周三该桌面应用程序下线时发现“活动”值得进一步审查，但尚未提供根本问题的详细信息。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
@@ -689,60 +743,6 @@
       "datetime": 1797512400,
       "category": "crypto",
       "related": ""
-    },
-    {
-      "headline": "《沙丘日》在好莱坞备受期待的首映周末中，迪士尼与华纳兄弟展开对决",
-      "summary": "迪士尼和漫威的《复仇者联盟：世界末日》和华纳兄弟的《沙丘：第三部分》均于周五在影院首映。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-      "datetime": 1797512101,
-      "category": "business",
-      "related": ""
-    },
-    {
-      "headline": "Fireblocks 声称其安全工具阻止了 5 亿美元的潜在加密货币盗窃",
-      "summary": "Fireblocks 自 9 月份以来调查的 API 密钥泄露事件中，超过一半都检测到了人工智能驱动的攻击工具。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797510646,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "比特币最可怕的信号就在这里，它有着看涨的历史",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "datetime": 1797510137,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "机场航站楼比以往任何时候都更加美丽，但延误和拥堵继续困扰着航空旅行",
-      "summary": "全国各地的机场都在投入数十亿美元进行改造，但延误、拥挤和拥堵继续阻碍航空旅行。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "datetime": 1797508801,
-      "category": "business",
-      "related": ""
-    },
-    {
-      "headline": "彼得森：美联储每天 5 万亿美元的支付系统从未遭到黑客攻击。人工智能正在引发新的恐惧",
-      "summary": "最近针对金融公司的网络攻击引发了人们对最重要的金融机构的质疑。美联储的系统安全吗？",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "datetime": 1797508801,
-      "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "Solana 联合创始人预计 2027 年第一季度实现抗量子区块终结",
-      "summary": "该提案将允许验证者使用抗量子签名来证明区块的最终性，而无需改变用户签署交易的方式。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797507551,
-      "category": "crypto",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -791,13 +791,13 @@
     }
   ],
   "btc_score": {
-    "score": 42.7,
+    "score": 42.1,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
-    "daily_score": 13.7,
-    "weekly_score": 29,
-    "btc_price": 45906.2,
-    "fear_greed": 4,
+    "daily_score": 13.8,
+    "weekly_score": 28.3,
+    "btc_price": 45367.5,
+    "fear_greed": 5,
     "indicators": [
       {
         "name": "AHR999",
@@ -829,8 +829,8 @@
       },
       {
         "name": "恐惧贪婪指数",
-        "value": 4,
-        "score": 4,
+        "value": 5,
+        "score": 5,
         "weight": 5,
         "group": "daily"
       },
@@ -871,8 +871,8 @@
       },
       {
         "name": "365日均线倍数",
-        "value": 0.63,
-        "score": 9,
+        "value": 0.62,
+        "score": 8,
         "weight": 6,
         "group": "weekly"
       },
@@ -885,15 +885,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 27,
-        "score": 12,
+        "value": 26.7,
+        "score": 11,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -38.5,
-        "score": 34,
+        "value": -97.7,
+        "score": 18,
         "weight": 4,
         "group": "weekly"
       }
@@ -1008,22 +1008,22 @@
         "text": "Uncertainty is cheap, certainty is expensive.",
         "url": "https://x.com/cburniske/status/2133671698755170353",
         "time": "Thu Dec 17 21:12:29 +0000 2026",
-        "likes": 174,
-        "retweets": 16
+        "likes": 440,
+        "retweets": 41
       },
       {
         "text": "$ZEC's performance following this upgrade will be informative for other networks as they proceed along their PQAI upgrade path. So far, $ZECUSD and $ZECBTC have merely come into support, we'll see where the 1W charts close. https://t.co/sh64o1aL11",
         "url": "https://x.com/cburniske/status/2133343309838070270",
         "time": "Wed Dec 16 23:27:35 +0000 2026",
-        "likes": 472,
+        "likes": 475,
         "retweets": 40
       },
       {
         "text": "While the PQAI scares are assumed to be a negative for crypto, we'll look back on them as a major coming of age moment for our industry. Once again we have hard problems to solve, which are relevant to all of society, and it's galvanizing great work from our best builders.",
         "url": "https://x.com/cburniske/status/2133323487226040432",
         "time": "Wed Dec 16 22:08:49 +0000 2026",
-        "likes": 1152,
-        "retweets": 162
+        "likes": 1163,
+        "retweets": 166
       },
       {
         "text": "Crypto's always been the fastest horse: to the downside, to the upside, and to PQAI.\n\nThe antagonist will become the protagonist; AI will lift the importance of blockchains to new heights. \n\nThose who capitulated never believed to begin with.",
@@ -1036,7 +1036,7 @@
         "text": "In 2017 a wise man told me: “When you think it’s over, it’ll just be getting started.”\n\nI think we’ll reflect upon 2026 as such a period for blockchains.",
         "url": "https://x.com/cburniske/status/2109304969421840737",
         "time": "Sun Oct 11 15:27:48 +0000 2026",
-        "likes": 2139,
+        "likes": 2140,
         "retweets": 203
       }
     ],
@@ -1052,14 +1052,14 @@
         "text": "on a related note, having gone deep in the nature vs nurture literature and observed my own kids, it’s increasingly clear to me that kids’ personality, character, and intelligence are mostly genetics, and parenting has v little impact. this realization, alongside the fact that",
         "url": "https://x.com/QwQiao/status/2133510781794730083",
         "time": "Thu Dec 17 10:33:03 +0000 2026",
-        "likes": 57,
+        "likes": 58,
         "retweets": 2
       },
       {
         "text": "i was stunned when the president at my 6yo’s school straight up told the parents there are only 5-10 colleges in the us worth going to. and it’s not all the ivy leagues and certainly not all the majors. the roi has gone effectively negative even before ai, and the trend started",
         "url": "https://x.com/QwQiao/status/2133505736537702444",
         "time": "Thu Dec 17 10:13:00 +0000 2026",
-        "likes": 279,
+        "likes": 287,
         "retweets": 10
       },
       {
@@ -1082,36 +1082,36 @@
         "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
         "url": "https://x.com/saylor/status/2133578529522769931",
         "time": "Thu Dec 17 15:02:16 +0000 2026",
-        "likes": 3286,
-        "retweets": 340
+        "likes": 3657,
+        "retweets": 371
       },
       {
         "text": "The sky is not falling, Laura. https://t.co/HD3rHhzoGv",
         "url": "https://x.com/saylor/status/2133190497514754405",
         "time": "Wed Dec 16 13:20:22 +0000 2026",
-        "likes": 6526,
-        "retweets": 688
+        "likes": 6578,
+        "retweets": 690
       },
       {
         "text": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
         "url": "https://x.com/saylor/status/2132908607687872788",
         "time": "Tue Dec 15 18:40:14 +0000 2026",
-        "likes": 10256,
-        "retweets": 1278
+        "likes": 10299,
+        "retweets": 1287
       },
       {
         "text": "Bitcoin is on sale. https://t.co/90X0MPqSzP",
         "url": "https://x.com/saylor/status/2132826476613419419",
         "time": "Tue Dec 15 13:13:52 +0000 2026",
-        "likes": 11217,
+        "likes": 11219,
         "retweets": 1029
       },
       {
         "text": "Proof of conviction. https://t.co/u3BLaWsFgc",
         "url": "https://x.com/saylor/status/2132556639240888677",
         "time": "Mon Dec 14 19:21:38 +0000 2026",
-        "likes": 6740,
-        "retweets": 568
+        "likes": 6744,
+        "retweets": 567
       }
     ],
     "viktorfischer": [
@@ -1155,97 +1155,97 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "我认为宝洁公司的股票在 5 年内将会达到这样的水平",
-        "url": "https://finnhub.io/api/news?id=adf8b6056f078bd3181d8ffcb1dfa39ace562c7cccc3996fa5ca456def99ca31",
-        "datetime": 1797536941,
+        "headline": "英伟达股票是便宜货还是落刀？",
+        "url": "https://finnhub.io/api/news?id=cb7e276dd1f1a66ff0d0ea5c17ae33196ab3ff3166a7e62d4406040823f08f60",
+        "datetime": 1797549602,
         "source": "Yahoo"
       },
       {
-        "headline": "华盛顿正在限制中国获得 Nvidia 芯片。阿里巴巴和腾讯转而关注美国数据中心。",
-        "url": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338",
-        "datetime": 1797536567,
+        "headline": "Apollo 股票和人工智能融资浪潮 接下来会发生什么",
+        "url": "https://finnhub.io/api/news?id=0850b7a6b0377cbd423c202a5cb6747846cb7702b92ebddf6457c8ece7be7f93",
+        "datetime": 1797549568,
         "source": "Yahoo"
       },
       {
-        "headline": "您应该在 1 月 5 日之前购买 Nvidia 股票吗？",
-        "url": "https://finnhub.io/api/news?id=28163cdf5ad3419ccf49e5e83a9ca761b1d921f0a6b4d028d1d69bc5bb8ee093",
-        "datetime": 1797536342,
+        "headline": "Nvidia 股价上涨使这 3 只 AI 芯片股重新受到关注",
+        "url": "https://finnhub.io/api/news?id=bcc60957081ae420fcdde88bde200a2dc1afe2e7b86a6a8804f1cf82f260aadc",
+        "datetime": 1797549443,
         "source": "Yahoo"
       },
       {
-        "headline": "从人工智能野心到盈利加速：华尔街是否低估了捷普的定价？",
-        "url": "https://finnhub.io/api/news?id=194bf6bdbc913972e172f8045f7c3592246a9281def3339ad07f1b21efcc77f3",
-        "datetime": 1797536100,
+        "headline": "Raydium 高管表示，将 meme 币与代币化股票配对，让没有经纪账户的交易者来到华尔街",
+        "url": "https://finnhub.io/api/news?id=1282e72b9996138ca1d63ce771e36fe78da32056b87a1d26f2ce06408cd68db7",
+        "datetime": 1797549431,
         "source": "Yahoo"
       },
       {
-        "headline": "人工智能热潮结束了吗？",
-        "url": "https://finnhub.io/api/news?id=a9c2269abd7de335f724ddef5a704c5957cb3f30ca3a94a3b0f60fd74dcc5e61",
-        "datetime": 1797536093,
+        "headline": "NVIDIA 高管预计机器人培训预算一年内将增加 10 倍",
+        "url": "https://finnhub.io/api/news?id=7f82a8efaf4dff54e52771218a422fc7a667087885d9bffcc58034c5b1b551f6",
+        "datetime": 1797549258,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
       {
-        "headline": "标准普尔 500 指数接近 1941 年以来未见的下滑",
-        "url": "https://finnhub.io/api/news?id=987bf6d6f67c35bfe797a8cd898c594b6a58012aba9007153b0cc34dc31c8d54",
-        "datetime": 1797535777,
+        "headline": "埃里克·谢里丹 (Eric Sheridan) 表示，亚马逊的企业、前沿模型和定制芯片组合“未被市场充分认识”。是时候购买了吗？",
+        "url": "https://finnhub.io/api/news?id=0259131881b8bd64d48ecd54c5ac514ae5aee327b9919c9a6c656f74ce501d4d",
+        "datetime": 1797549239,
         "source": "Yahoo"
       },
       {
-        "headline": "SPY 看起来更便宜，但利润却起到了作用",
-        "url": "https://finnhub.io/api/news?id=0eac368e5fe668a5003b83f46fcf43ee778c66f986a69b79093b1d2284ab2c52",
-        "datetime": 1797535650,
+        "headline": "12 月 17 日今日股市：随着科技股反弹，苹果公司因美光交易而上涨",
+        "url": "https://finnhub.io/api/news?id=44a819584803473283a524a969c3854844dc7046f7ed3f8572a97a270ff8f7ec",
+        "datetime": 1797548848,
         "source": "Yahoo"
       },
       {
-        "headline": "关键报告：B2B 买家现在开始使用人工智能搜索提供商的频率几乎与谷歌一样频繁",
-        "url": "https://finnhub.io/api/news?id=ccf72bdc9a99886380ad3b47260cf7802e311cec197d489a02dbfcb792fa3c44",
-        "datetime": 1797535080,
+        "headline": "联邦贸易委员会和司法部加强对反向收购雇佣交易的反垄断监管",
+        "url": "https://finnhub.io/api/news?id=c60279d3fd77e92d2d386b18a82e464c727fd111be7b3b4f5ac8d44d2491f229",
+        "datetime": 1797548030,
         "source": "Yahoo"
       },
       {
-        "headline": "比尔·阿克曼（Bill Ackman）支持优步的牛市：商品化的机器人出租车帮助其网络",
-        "url": "https://finnhub.io/api/news?id=7b10bca817a93ef487ec64392431f45e446dad04afba8db3dc9e040a287acdfb",
-        "datetime": 1797534489,
+        "headline": "卢特尼克为黄仁勋辩护后，投资者纷纷重返人工智能和科技行业，道指飙升 1,000 点",
+        "url": "https://finnhub.io/api/news?id=3539a95b4487a4a9ef894ef47fc4616e89243380fb287e62d52a107d1217445f",
+        "datetime": 1797546989,
         "source": "Yahoo"
       },
       {
-        "headline": "Google 财经登陆 iPhone 并推出专门的 iOS 应用",
-        "url": "https://finnhub.io/api/news?id=6d86c90d7613e14ae3394f121b4e1893ac87a40216f8b78ab7606b956f4c7dc2",
-        "datetime": 1797534089,
+        "headline": "随着谷歌打压竞争对手的人工智能代理，深水公司的蒙斯特对 Alphabet 的态度从“谨慎转向谨慎乐观”",
+        "url": "https://finnhub.io/api/news?id=06fc95b115fcf793f4a88445aaadbf710b42a42010bdc54a683411684621b854",
+        "datetime": 1797544878,
         "source": "Yahoo"
       }
     ],
     "TSLA": [
       {
-        "headline": "人工智能涨势带动纳斯达克指数领先美光财报，特斯拉股价上涨 4%",
-        "url": "https://finnhub.io/api/news?id=ad03ea27c72fdf81bf5e8bac93a8f619ba30bd378ff4ee7edfdbacb5132b8855",
-        "datetime": 1797532418,
+        "headline": "特斯拉股价 2026 年将下跌 18%。欧洲可能会在 2027 年提供帮助。",
+        "url": "https://finnhub.io/api/news?id=5df4002197ebd601d72d09ef1799b8fc40c3e56bcc6bb9b72af214613b4c0c77",
+        "datetime": 1797549602,
         "source": "Yahoo"
       },
       {
-        "headline": "Meta 将从一月份开始为员工提供每月 AI 代币预算",
-        "url": "https://finnhub.io/api/news?id=34c0da428293cccb5cf1bf62b9349167fcf56fb7189fde005198eab6bc3f0d75",
-        "datetime": 1797532355,
+        "headline": "埃隆·马斯克表示，拥有一辆特斯拉或任何汽车很快将成为可选的",
+        "url": "https://finnhub.io/api/news?id=8451fb00b5e618b7fa69f2f5c41ba716db0608204986e4e0c4457b8840b1348a",
+        "datetime": 1797546780,
         "source": "Yahoo"
       },
       {
-        "headline": "福特今年仍下跌 11%。国会对中国汽车实施 15 年禁令，现在转向特朗普，能否让福特股价回到 13 美元？",
-        "url": "https://finnhub.io/api/news?id=844ce8da57f4e703ce8ab036e1f285cb286582c42cbf2743ab7c95e5dfab5bed",
-        "datetime": 1797529726,
+        "headline": "YouTuber 戴夫·李 (Dave Lee) 表示，埃隆·马斯克 (Elon Musk) 的 Tesla Cybercab 在奥斯汀的高峰定价期间比 Uber 便宜了近 70%：“迫不及待地想看看……”",
+        "url": "https://finnhub.io/api/news?id=f9e8c7f573fccbc5c400b97a202286775d5c61f83d635aef36001266b26c579a",
+        "datetime": 1797546608,
         "source": "Yahoo"
       },
       {
-        "headline": "Cathie Wood 的 ARK 预计到 2036 年 SpaceX 的利润将达到 46 万亿美元。这对特斯拉股东意味着什么",
-        "url": "https://finnhub.io/api/news?id=4ba010a8c4db3f6cc7dd8a9605222056ed3ca52fc1d2adca9eaf93b40007e9e1",
-        "datetime": 1797527824,
+        "headline": "马斯克承诺 2027 年“将会更加狂野”。特斯拉的 Robotaxi 现在必须体现在其收入中",
+        "url": "https://finnhub.io/api/news?id=8c9f851ee0c6b0a968f0e1c1e89830af2d970458c0b85331453dd5d27cd6c44a",
+        "datetime": 1797541391,
         "source": "Yahoo"
       },
       {
-        "headline": "一位 65 岁的老人以 311 美元的价格购买了 1,000 股特斯拉股票，刚刚目睹科技股上涨 4%。这是他的收益增长了多少",
-        "url": "https://finnhub.io/api/news?id=2f98c7d1096a84698241592c02a18f752912368b4226e7b51211f2461d1aa286",
-        "datetime": 1797527040,
+        "headline": "Stellantis 计划闲置北美生产工厂。特斯拉、Rivian 或 Lucid 投资者应该担心吗？",
+        "url": "https://finnhub.io/api/news?id=6fe4744fb13562df6a868b77842c1d6569c3b355d2b60c846cda0da786214fb1",
+        "datetime": 1797539761,
         "source": "Yahoo"
       }
     ],
@@ -1305,12 +1305,6 @@
         "url": "https://finnhub.io/api/news?id=59395e8f7f0d858a647b986a204a19934a6dfdcc7eaa0ab0955a8da8235e98dc",
         "datetime": 1797264180,
         "source": "Yahoo"
-      },
-      {
-        "headline": "关于瑞幸咖啡 (LKNCY) 评级升级至强力买入，您需要了解的一切",
-        "url": "https://finnhub.io/api/news?id=3fb1caa6bb1a654e4d416f194e764e31105036a128ae1f10d4a023813877c51e",
-        "datetime": 1796918404,
-        "source": "Yahoo"
       }
     ],
     "BTC": [
@@ -1365,13 +1359,13 @@
         "source": "Cointelegraph"
       },
       {
-        "headline": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+        "headline": "以太坊测试更快的质押退出，价值 20 亿美元的 ETH 等待提取",
         "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1797361843,
         "source": "Cointelegraph"
       },
       {
-        "headline": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+        "headline": "“撕掉创可贴”：Vitalik Buterin 推销 160 位以太坊安全",
         "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1797313091,
         "source": "Cointelegraph"
@@ -1399,7 +1393,7 @@
         "source": "CoinDesk"
       },
       {
-        "headline": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+        "headline": "由于风险大于收入，Aave 提案寻求缩减代币借贷规模",
         "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1797369026,
         "source": "Cointelegraph"
@@ -1429,7 +1423,7 @@
     "TAO": [],
     "NEAR": [
       {
-        "headline": "NEAR Protocol 首席执行官 Illia Polosukhin 总结 2026 年：\n\n“这是 NEAR 令人惊叹的一年，从技术基础到跨多个不同垂直领域的经过验证的产品市场契合度。”",
+        "headline": "NEAR Protocol 首席执行官 Illia Polosukhin 总结 2026 年：\n\n“这是 NEAR 从技术基础到跨多个不同垂直领域经过验证的产品市场契合度的惊人一年。”",
         "url": "https://x.com/NEARProtocol/status/2133650456115384382",
         "datetime": 1797536884,
         "source": "@NEARProtocol"
