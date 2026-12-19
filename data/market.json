@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:17:10.038Z",
+  "updated_at": "2026-12-19T19:27:26.682Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 47289,
-      "change_pct": 5.42
+      "price": 47002,
+      "change_pct": 2.82
     },
     {
       "symbol": "ETH",
-      "price": 1563.1,
-      "change_pct": 6.59
+      "price": 1548.91,
+      "change_pct": 3.46
     },
     {
       "symbol": "SOL",
-      "price": 60.48,
-      "change_pct": 8.81
+      "price": 59.89,
+      "change_pct": 3.82
     },
     {
       "symbol": "HYPE",
-      "price": 65.99,
-      "change_pct": 2.92
+      "price": 66.16,
+      "change_pct": 1.4
     },
     {
       "symbol": "ZEC",
-      "price": 669.76,
-      "change_pct": 3.22
+      "price": 676.11,
+      "change_pct": 2.6
     },
     {
       "symbol": "TAO",
-      "price": 178.96,
-      "change_pct": 12.32
+      "price": 177.79,
+      "change_pct": 9.47
     },
     {
       "symbol": "SKY",
-      "price": 1108.26,
-      "change_pct": 4.99
+      "price": 1096.55,
+      "change_pct": 4.37
     },
     {
       "symbol": "AAVE",
-      "price": 95.8,
-      "change_pct": 3.26
+      "price": 95.44,
+      "change_pct": 0.76
     },
     {
       "symbol": "BNB",
-      "price": 456.25,
-      "change_pct": 4.42
+      "price": 452.63,
+      "change_pct": 2.08
     },
     {
       "symbol": "NEAR",
       "price": 2.38,
-      "change_pct": 4.18
+      "change_pct": 2.03
     },
     {
       "symbol": "DOGE",
-      "price": 0.050054,
-      "change_pct": 8.19
+      "price": 0.0497598,
+      "change_pct": 4.55
     },
     {
       "symbol": "SPACEX",
-      "price": 129.64,
-      "change_pct": 4.73
+      "price": 129.32,
+      "change_pct": 3.28
     }
   ],
   "earnings": {
@@ -475,8 +475,44 @@
   },
   "news": [
     {
+      "headline": "从市场暴跌到反弹：我们如何度过华尔街股市疯狂的一周",
+      "summary": "上周的波动强化了保持充足现金并在其他人抛售时有纪律地部署现金的价值。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "datetime": 1797704398,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "MEXC Prediction Markets 推出 Combo 以实现多事件组合交易",
+      "summary": "科摩罗穆萨穆杜，2026 年 6 月 9 日 /美通社/ — 零费用数字资产交易先驱 MEXC 与其合作者合作，正式推出了其预测市场生态系统中的一项新功能 Combo。这标志着中心化平台首次引入多事件通信",
+      "source": "Cryptocurrency News",
+      "url": "https://cryptocurrencynews.com/crypto/mexc-prediction-markets-launches-combo-to-enable-multi-event-combination-trading/",
+      "datetime": 1797703975,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "专家表示，如果你对朋友的巨大工作胜利感到奇怪，那么你并不是一个坏人，以下是如何处理它",
+      "summary": "友谊专家安娜·戈德法布 (Anna Goldfarb) 分享了她关于如何应对朋友成功带来的复杂情绪的最佳建议。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "datetime": 1797694201,
+      "category": "top news",
+      "related": ""
+    },
+    {
+      "headline": "审计员在导致 Hylo 储户损失 990 万美元的 5 个月前下调了定价缺陷评级",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "datetime": 1797692400,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "年近 30 的 Z 世代感觉自己已经做好了成长的准备。世界会允许他们吗？",
-      "summary": "CNBC Make It 询问了超过 500 名即将年满 30 岁的 Z 世代，询问“成年期”是否像他们想象的那样。",
+      "summary": "CNBC Make It 向 500 多名即将年满 30 岁的 Z 世代询问了“成年期”是否像他们想象的那样。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
       "datetime": 1797685802,
@@ -556,7 +592,7 @@
       "related": ""
     },
     {
-      "headline": "法国议会通过2027年预算，不征收稳定币互换税",
+      "headline": "法国议会通过2027年预算，不含稳定币互换税",
       "summary": "另一项法案将对某些稳定币的掉期收益征税，并且如果自我托管持有量超过 50,000 欧元，则需要进行钱包报告。",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -575,7 +611,7 @@
     },
     {
       "headline": "另一家热门 IPO 快速跻身纳斯达克 100 指数——此外，美光科技在人工智能食物链中向上游移动",
-      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；下午交易最后一小时的可行更新。",
+      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；及时发布可操作的下午更新，正好赶上交易的最后一个小时。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
       "datetime": 1797622291,
@@ -707,42 +743,6 @@
       "datetime": 1797603668,
       "category": "top news",
       "related": ""
-    },
-    {
-      "headline": "2027年铜价预测：金属市场日渐衰落的人工智能交易能否反弹？",
-      "summary": "铜一直是金属市场人工智能热潮的交易对象。价格预测人士表示，好时光已经结束，2027 年可能不会再出现。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-      "datetime": 1797603379,
-      "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "比特币技术面：卖家仍处于控制之中，40,000 美元和 50,000 美元区域定义了更广泛的范围",
-      "summary": "<p>日线图：更广泛的护栏已被定义</p><p>比特币的价格仍处于更广泛的区间内，但本周交易中仍保持看跌倾向。 </p><p>看一下日线图，有两个重要的波动区域很好地控制了价格",
-      "source": "Forexlive",
-      "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
-      "datetime": 1797603299,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "周五股市最值得关注的 10 件事",
-      "summary": "由于盈利未能满足我们的所有要求，美光科技的股价正在下跌。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-      "datetime": 1797602538,
-      "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "World Liberty Financial 同意支付孙宇晨 3.65 万美元的法律费用",
-      "summary": "在 World Liberty Financial 未能披露其与阿联酋的所有权关系后，Tron 创始人寻求近 264,000 美元的制裁。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797601907,
-      "category": "crypto",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -754,7 +754,7 @@
       "company": "Anthropic",
       "news": [
         {
-          "headline": "加密货币多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
+          "headline": "加密多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
           "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
           "datetime": 1797436800
         }
@@ -786,12 +786,12 @@
     }
   ],
   "btc_score": {
-    "score": 42.6,
+    "score": 42.7,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
     "daily_score": 13.8,
-    "weekly_score": 28.8,
-    "btc_price": 47327.3,
+    "weekly_score": 28.9,
+    "btc_price": 47016.1,
     "fear_greed": 6,
     "indicators": [
       {
@@ -880,15 +880,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 27.7,
+        "value": 27.5,
         "score": 13,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -64,
-        "score": 27,
+        "value": -57.8,
+        "score": 29,
         "weight": 4,
         "group": "weekly"
       }
@@ -1003,7 +1003,7 @@
         "text": "Uncertainty is cheap, certainty is expensive.",
         "url": "https://x.com/cburniske/status/2133671698755170353",
         "time": "Thu Dec 17 21:12:29 +0000 2026",
-        "likes": 767,
+        "likes": 770,
         "retweets": 73
       },
       {
@@ -1011,13 +1011,13 @@
         "url": "https://x.com/cburniske/status/2133343309838070270",
         "time": "Wed Dec 16 23:27:35 +0000 2026",
         "likes": 476,
-        "retweets": 40
+        "retweets": 41
       },
       {
         "text": "While the PQAI scares are assumed to be a negative for crypto, we'll look back on them as a major coming of age moment for our industry. Once again we have hard problems to solve, which are relevant to all of society, and it's galvanizing great work from our best builders.",
         "url": "https://x.com/cburniske/status/2133323487226040432",
         "time": "Wed Dec 16 22:08:49 +0000 2026",
-        "likes": 1193,
+        "likes": 1192,
         "retweets": 171
       },
       {
@@ -1025,7 +1025,7 @@
         "url": "https://x.com/cburniske/status/2130064252325241154",
         "time": "Mon Dec 07 22:17:47 +0000 2026",
         "likes": 1845,
-        "retweets": 194
+        "retweets": 193
       },
       {
         "text": "In 2017 a wise man told me: “When you think it’s over, it’ll just be getting started.”\n\nI think we’ll reflect upon 2026 as such a period for blockchains.",
@@ -1037,10 +1037,17 @@
     ],
     "QwQiao": [
       {
+        "text": "buffett said many years ago that his children will inherit “enough to do anything, not enough to do nothing”.\n\n$20m to each child is both reasonable and consistent with the above. sudden wealth syndrome is real — the personal and societal distortion is enormous watching ur net",
+        "url": "https://x.com/QwQiao/status/2134308978632896517",
+        "time": "Sat Dec 19 15:24:48 +0000 2026",
+        "likes": 93,
+        "retweets": 2
+      },
+      {
         "text": "13000+ rare diseases. about 4 in 5 have no approved drug that treats the cause. so i built https://t.co/JIguGnAH12, a free map of existing drugs that could be repurposed for each one of these rare diseases.\n\nhow it works:\n\n- ai read 1,360,000+ papers on pubmed and joined up 25 https://t.co/wbjXntPars",
         "url": "https://x.com/QwQiao/status/2133921457566572544",
         "time": "Fri Dec 18 13:44:56 +0000 2026",
-        "likes": 272,
+        "likes": 273,
         "retweets": 20
       },
       {
@@ -1063,50 +1070,43 @@
         "time": "Thu Dec 17 10:13:00 +0000 2026",
         "likes": 301,
         "retweets": 11
-      },
-      {
-        "text": "for better or worse the 2013 analog mostly played out for zec. i was hoping for at least one more leg up above $1700 but we couldn’t fight the gravity of the broader bear market. \n\nbase case moving forward is a long bottoming process and period of apathy lasting up to a year,",
-        "url": "https://x.com/QwQiao/status/2132829865208680958",
-        "time": "Tue Dec 15 13:27:20 +0000 2026",
-        "likes": 315,
-        "retweets": 18
       }
     ],
     "saylor": [
       {
+        "text": "Stretch ($STRC) returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest was $SGOV at 4%. https://t.co/PxT1wNmUkS",
+        "url": "https://x.com/saylor/status/2134339841882042787",
+        "time": "Sat Dec 19 17:27:27 +0000 2026",
+        "likes": 1554,
+        "retweets": 142
+      },
+      {
         "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
         "url": "https://x.com/saylor/status/2133578529522769931",
         "time": "Thu Dec 17 15:02:16 +0000 2026",
-        "likes": 4894,
-        "retweets": 482
+        "likes": 4910,
+        "retweets": 483
       },
       {
         "text": "The sky is not falling, Laura. https://t.co/HD3rHhzoGv",
         "url": "https://x.com/saylor/status/2133190497514754405",
         "time": "Wed Dec 16 13:20:22 +0000 2026",
-        "likes": 6782,
-        "retweets": 721
+        "likes": 6790,
+        "retweets": 722
       },
       {
         "text": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
         "url": "https://x.com/saylor/status/2132908607687872788",
         "time": "Tue Dec 15 18:40:14 +0000 2026",
-        "likes": 10939,
-        "retweets": 1409
+        "likes": 10987,
+        "retweets": 1426
       },
       {
         "text": "Bitcoin is on sale. https://t.co/90X0MPqSzP",
         "url": "https://x.com/saylor/status/2132826476613419419",
         "time": "Tue Dec 15 13:13:52 +0000 2026",
-        "likes": 11247,
-        "retweets": 1035
-      },
-      {
-        "text": "Proof of conviction. https://t.co/u3BLaWsFgc",
-        "url": "https://x.com/saylor/status/2132556639240888677",
-        "time": "Mon Dec 14 19:21:38 +0000 2026",
-        "likes": 6762,
-        "retweets": 568
+        "likes": 11253,
+        "retweets": 1037
       }
     ],
     "viktorfischer": [
@@ -1150,97 +1150,97 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-        "url": "https://finnhub.io/api/news?id=2d48d680b46257c4822f2a749ecc270593e9acc6b509f7e1a86d2220772844cd",
-        "datetime": 1797686402,
+        "headline": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+        "url": "https://finnhub.io/api/news?id=bbbd43bc6454725a8574617bcede73d41327c94bb50fcbbfdd32f89ad5923cbb",
+        "datetime": 1797702781,
         "source": "Yahoo"
       },
       {
-        "headline": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later)",
-        "url": "https://finnhub.io/api/news?id=3133ce770989e323a35ae9ee62728c0080dfd12ecfc5365880796e69e367d010",
-        "datetime": 1797686402,
+        "headline": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+        "url": "https://finnhub.io/api/news?id=ac84b2c5b2792a643b58b663ecb1cfc2594de7971e62f8f6d76f3fb3065d2929",
+        "datetime": 1797696002,
         "source": "Yahoo"
       },
       {
-        "headline": "The Trading Day Doesn’t End at the Closing Bell Anymore. What's That Mean for You?",
-        "url": "https://finnhub.io/api/news?id=5e5c81c4f08fc2439d9afa96f161083bd5b19eaa9a244c8249786f8c4556857e",
-        "datetime": 1797686402,
+        "headline": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+        "url": "https://finnhub.io/api/news?id=a42ca4f7160c051def0964a4d61ba0492becb8f2488e73e46561f54eb2844f18",
+        "datetime": 1797695528,
         "source": "Yahoo"
       },
       {
-        "headline": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-        "url": "https://finnhub.io/api/news?id=1b922560703a946b371165b2a4b5ba42d19b2116cbc9ec25d356f176c7004c6b",
-        "datetime": 1797685597,
+        "headline": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+        "url": "https://finnhub.io/api/news?id=39a7665a2743631a5dc9c02a94c832595d4c98a6df6224a485cf3ad7d6d8987e",
+        "datetime": 1797694382,
         "source": "Yahoo"
       },
       {
-        "headline": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
-        "url": "https://finnhub.io/api/news?id=78dfea2fc2c7c6ae2bbf816b89ca2e03db95d681be29cd83676d8dc93c6a8067",
-        "datetime": 1797685419,
+        "headline": "Retiring in 2027? Your Last-Minute Checklist",
+        "url": "https://finnhub.io/api/news?id=063eb1c8eb0ef0797b389859b5c7b6dcf459e10027f6ef590f6e25da124e18dd",
+        "datetime": 1797694142,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
       {
-        "headline": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-        "url": "https://finnhub.io/api/news?id=0a6fa8dff79ef4e16f2ad964a5d9a83f46ae110f5b91ee176db73343ba879d56",
-        "datetime": 1797685599,
+        "headline": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+        "url": "https://finnhub.io/api/news?id=6b4f4f7c4d35adbbdd05e5fad426576ffa48990f4f8028ed1713c771085fbf68",
+        "datetime": 1797701701,
         "source": "Yahoo"
       },
       {
-        "headline": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
-        "url": "https://finnhub.io/api/news?id=1b922560703a946b371165b2a4b5ba42d19b2116cbc9ec25d356f176c7004c6b",
-        "datetime": 1797685597,
+        "headline": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+        "url": "https://finnhub.io/api/news?id=a42ca4f7160c051def0964a4d61ba0492becb8f2488e73e46561f54eb2844f18",
+        "datetime": 1797695528,
         "source": "Yahoo"
       },
       {
-        "headline": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
-        "url": "https://finnhub.io/api/news?id=1423a76a39a38b03a3b2807a2e4c41c6f34d11bac3f5c984143f09dfa38cd0a0",
-        "datetime": 1797684602,
+        "headline": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build?",
+        "url": "https://finnhub.io/api/news?id=55f88546dfe723263fdfd678aae7fb9209f168c16b6d6ec9f3a6baa6fed46bff",
+        "datetime": 1797692790,
         "source": "Yahoo"
       },
       {
-        "headline": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-        "url": "https://finnhub.io/api/news?id=9181b08c5d12f2345b9c7baca1dfa33952ebaec07e384d396901cc2a316cdd49",
-        "datetime": 1797684457,
+        "headline": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+        "url": "https://finnhub.io/api/news?id=14d9f2ba971b2090658e88ec74f8a5af85c3583a424f29d0afda115bbf53717f",
+        "datetime": 1797692788,
         "source": "Yahoo"
       },
       {
-        "headline": "A $2.1 Billion Fund Bought These 3 Stocks Last Quarter",
-        "url": "https://finnhub.io/api/news?id=4a09505b9469d25e4792dde1d66d4fdf20522c8018b5b4926cb4087372524c52",
-        "datetime": 1797682938,
+        "headline": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
+        "url": "https://finnhub.io/api/news?id=c2ae0d0e578fd491749bbef8d8f0225c1735d6ea4cfd79c6e509c6022eba85a2",
+        "datetime": 1797688911,
         "source": "Yahoo"
       }
     ],
     "TSLA": [
       {
-        "headline": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
-        "url": "https://finnhub.io/api/news?id=4e7d77b330be9278fb4899dc388017c327bc70acdcc6d287ed53b79bc5d40fb0",
-        "datetime": 1797683400,
+        "headline": "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
+        "url": "https://finnhub.io/api/news?id=b18c842ab8d473bb575e43cff65b55a0afa79deb2e43b6e52227e562479b063e",
+        "datetime": 1797701847,
         "source": "Yahoo"
       },
       {
-        "headline": "Elon Musk sends final warning to Americans before holidays amid chilling China news — will the US ‘1,000% go bankrupt’?",
-        "url": "https://finnhub.io/api/news?id=959666fd79db7142d0f6f1f124b3879780641242a4e2f96443b021ac47f00b6b",
-        "datetime": 1797683400,
+        "headline": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+        "url": "https://finnhub.io/api/news?id=557282dabf352d061d9cfbfd917db16f44a64ff030d656bb73da66d33608b3c8",
+        "datetime": 1797700802,
         "source": "Yahoo"
       },
       {
-        "headline": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
-        "url": "https://finnhub.io/api/news?id=9d16c19336b05735ea7918c4e2fd8d039138f6b9dc577dc7aa634d419d3cdf16",
-        "datetime": 1797683221,
+        "headline": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+        "url": "https://finnhub.io/api/news?id=3cc32b9a259fa8275dcfbff068e91af2186c3447ef57d160d26a13d7d997c856",
+        "datetime": 1797694620,
         "source": "Yahoo"
       },
       {
-        "headline": "Tesla Stock And The China Minerals Question Investors Cannot Ignore",
-        "url": "https://finnhub.io/api/news?id=c5d38e20ceb5a7962496550352f80335497758e264ba0dc8b8689e657bd6f210",
-        "datetime": 1797682245,
+        "headline": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+        "url": "https://finnhub.io/api/news?id=e9ebcc14ff4e3d39708f0169fbd8bcf31bf06df5ffba36fba45c285c53d0174e",
+        "datetime": 1797694591,
         "source": "Yahoo"
       },
       {
-        "headline": "MarketBeat Week In Review - 12/14 - 12/18",
-        "url": "https://finnhub.io/api/news?id=1d58824453ccd992ed0b5673cffb091de3c1ac3ced1c427c332726db568de89b",
-        "datetime": 1797681600,
+        "headline": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
+        "url": "https://finnhub.io/api/news?id=89f4119309f0be3a8a1a5d4cc2683055d52923b41df52e1e240e3d18a4c6181e",
+        "datetime": 1797692598,
         "source": "Yahoo"
       }
     ],
@@ -1334,10 +1334,10 @@
         "source": "Cointelegraph"
       },
       {
-        "headline": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
-        "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
-        "datetime": 1797603299,
-        "source": "Forexlive"
+        "headline": "Bitcoin’s year in summary: More pain, less gain",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+        "datetime": 1797596560,
+        "source": "CoinDesk"
       }
     ],
     "ETH": [
@@ -1437,6 +1437,12 @@
     ],
     "NEAR": [
       {
+        "headline": "NEAR's 2026, in one read.\n\n$45B+ through NEAR Intents. Private Al at scale. Post-quantum signing on mainnet.\n\nAnd why 2027 is about putting it all to work👇",
+        "url": "https://x.com/NEARProtocol/status/2134348792434712813",
+        "datetime": 1797703381,
+        "source": "@NEARProtocol"
+      },
+      {
         "headline": "2026 was the year NEAR delivered, with huge growth across NEAR Intents and NEAR Al.\n\nFor a short summary of what was shipped, see below. For the full report with all the details, click here:",
         "url": "https://x.com/NEARProtocol/status/2133976312914059654",
         "datetime": 1797614575,
@@ -1446,12 +1452,6 @@
         "headline": "NEAR Protocol CEO Illia Polosukhin wraps up 2026:\n\n“It has been an amazing year of NEAR going from a technology base to a verified product-market fit across a number of different verticals.”",
         "url": "https://x.com/NEARProtocol/status/2133650456115384382",
         "datetime": 1797536884,
-        "source": "@NEARProtocol"
-      },
-      {
-        "headline": "NEAR leveled up in 2026. Here’s a look back:",
-        "url": "https://x.com/NEARProtocol/status/2133604453102092307",
-        "datetime": 1797525916,
         "source": "@NEARProtocol"
       }
     ],
