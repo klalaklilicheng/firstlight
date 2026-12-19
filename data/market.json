@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:27:26.682Z",
+  "updated_at": "2026-12-19T22:40:51.273Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 47002,
-      "change_pct": 2.82
+      "price": 47128,
+      "change_pct": 3.05
     },
     {
       "symbol": "ETH",
-      "price": 1548.91,
-      "change_pct": 3.46
+      "price": 1559.67,
+      "change_pct": 2.88
     },
     {
       "symbol": "SOL",
-      "price": 59.89,
-      "change_pct": 3.82
+      "price": 60.17,
+      "change_pct": 4.15
     },
     {
       "symbol": "HYPE",
-      "price": 66.16,
-      "change_pct": 1.4
+      "price": 66.43,
+      "change_pct": 0.13
     },
     {
       "symbol": "ZEC",
-      "price": 676.11,
-      "change_pct": 2.6
+      "price": 680.49,
+      "change_pct": 0.83
     },
     {
       "symbol": "TAO",
-      "price": 177.79,
-      "change_pct": 9.47
+      "price": 179.1,
+      "change_pct": 9.16
     },
     {
       "symbol": "SKY",
-      "price": 1096.55,
-      "change_pct": 4.37
+      "price": 1063.05,
+      "change_pct": 2.16
     },
     {
       "symbol": "AAVE",
-      "price": 95.44,
-      "change_pct": 0.76
+      "price": 96.5,
+      "change_pct": 0.02
     },
     {
       "symbol": "BNB",
-      "price": 452.63,
-      "change_pct": 2.08
+      "price": 454.14,
+      "change_pct": 2.51
     },
     {
       "symbol": "NEAR",
-      "price": 2.38,
-      "change_pct": 2.03
+      "price": 2.43,
+      "change_pct": 3.87
     },
     {
       "symbol": "DOGE",
-      "price": 0.0497598,
-      "change_pct": 4.55
+      "price": 0.050032,
+      "change_pct": 4.51
     },
     {
       "symbol": "SPACEX",
-      "price": 129.32,
-      "change_pct": 3.28
+      "price": 128.71,
+      "change_pct": 0.95
     }
   ],
   "earnings": {
@@ -512,7 +512,7 @@
     },
     {
       "headline": "年近 30 的 Z 世代感觉自己已经做好了成长的准备。世界会允许他们吗？",
-      "summary": "CNBC Make It 向 500 多名即将年满 30 岁的 Z 世代询问了“成年期”是否像他们想象的那样。",
+      "summary": "CNBC Make It 询问了超过 500 名即将年满 30 岁的 Z 世代，询问“成年期”是否像他们想象的那样。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
       "datetime": 1797685802,
@@ -592,7 +592,7 @@
       "related": ""
     },
     {
-      "headline": "法国议会通过2027年预算，不含稳定币互换税",
+      "headline": "法国议会通过2027年预算，不征收稳定币互换税",
       "summary": "另一项法案将对某些稳定币的掉期收益征税，并且如果自我托管持有量超过 50,000 欧元，则需要进行钱包报告。",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -611,7 +611,7 @@
     },
     {
       "headline": "另一家热门 IPO 快速跻身纳斯达克 100 指数——此外，美光科技在人工智能食物链中向上游移动",
-      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；及时发布可操作的下午更新，正好赶上交易的最后一个小时。",
+      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；下午交易最后一小时的可行更新。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
       "datetime": 1797622291,
@@ -754,7 +754,7 @@
       "company": "Anthropic",
       "news": [
         {
-          "headline": "加密多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
+          "headline": "加密货币多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
           "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
           "datetime": 1797436800
         }
@@ -786,12 +786,12 @@
     }
   ],
   "btc_score": {
-    "score": 42.7,
+    "score": 42.8,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
     "daily_score": 13.8,
-    "weekly_score": 28.9,
-    "btc_price": 47016.1,
+    "weekly_score": 29,
+    "btc_price": 47122.9,
     "fear_greed": 6,
     "indicators": [
       {
@@ -880,15 +880,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 27.5,
+        "value": 27.6,
         "score": 13,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -57.8,
-        "score": 29,
+        "value": -55,
+        "score": 30,
         "weight": 4,
         "group": "weekly"
       }
@@ -1003,8 +1003,8 @@
         "text": "Uncertainty is cheap, certainty is expensive.",
         "url": "https://x.com/cburniske/status/2133671698755170353",
         "time": "Thu Dec 17 21:12:29 +0000 2026",
-        "likes": 770,
-        "retweets": 73
+        "likes": 771,
+        "retweets": 74
       },
       {
         "text": "$ZEC's performance following this upgrade will be informative for other networks as they proceed along their PQAI upgrade path. So far, $ZECUSD and $ZECBTC have merely come into support, we'll see where the 1W charts close. https://t.co/sh64o1aL11",
@@ -1040,7 +1040,7 @@
         "text": "buffett said many years ago that his children will inherit “enough to do anything, not enough to do nothing”.\n\n$20m to each child is both reasonable and consistent with the above. sudden wealth syndrome is real — the personal and societal distortion is enormous watching ur net",
         "url": "https://x.com/QwQiao/status/2134308978632896517",
         "time": "Sat Dec 19 15:24:48 +0000 2026",
-        "likes": 93,
+        "likes": 109,
         "retweets": 2
       },
       {
@@ -1077,36 +1077,36 @@
         "text": "Stretch ($STRC) returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest was $SGOV at 4%. https://t.co/PxT1wNmUkS",
         "url": "https://x.com/saylor/status/2134339841882042787",
         "time": "Sat Dec 19 17:27:27 +0000 2026",
-        "likes": 1554,
-        "retweets": 142
+        "likes": 2425,
+        "retweets": 209
       },
       {
         "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
         "url": "https://x.com/saylor/status/2133578529522769931",
         "time": "Thu Dec 17 15:02:16 +0000 2026",
-        "likes": 4910,
-        "retweets": 483
+        "likes": 4916,
+        "retweets": 484
       },
       {
         "text": "The sky is not falling, Laura. https://t.co/HD3rHhzoGv",
         "url": "https://x.com/saylor/status/2133190497514754405",
         "time": "Wed Dec 16 13:20:22 +0000 2026",
-        "likes": 6790,
+        "likes": 6796,
         "retweets": 722
       },
       {
         "text": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
         "url": "https://x.com/saylor/status/2132908607687872788",
         "time": "Tue Dec 15 18:40:14 +0000 2026",
-        "likes": 10987,
-        "retweets": 1426
+        "likes": 11002,
+        "retweets": 1430
       },
       {
         "text": "Bitcoin is on sale. https://t.co/90X0MPqSzP",
         "url": "https://x.com/saylor/status/2132826476613419419",
         "time": "Tue Dec 15 13:13:52 +0000 2026",
-        "likes": 11253,
-        "retweets": 1037
+        "likes": 11254,
+        "retweets": 1038
       }
     ],
     "viktorfischer": [
@@ -1114,21 +1114,21 @@
         "text": "💯💯💯",
         "url": "https://x.com/viktorfischer/status/2133623333157490883",
         "time": "Thu Dec 17 18:00:18 +0000 2026",
-        "likes": 8,
+        "likes": 9,
         "retweets": 0
       },
       {
         "text": "I know: bear market vibes. But hey: good news is we've got RWA yield. You can generate 11.02% on $USDC or robinhood:0x5fc5360d0400a0fd4f2af552add042d716f1d168 while waiting for the bottom :) \n\nOrigin of yield is tradfi reinsurance via @onrefinance",
         "url": "https://x.com/viktorfischer/status/2132752610171969754",
         "time": "Tue Dec 15 08:20:21 +0000 2026",
-        "likes": 12,
+        "likes": 13,
         "retweets": 0
       },
       {
         "text": "The biggest threat of AI is humans outsourcing their thinking",
         "url": "https://x.com/viktorfischer/status/2131680435239547175",
         "time": "Sat Dec 12 09:19:55 +0000 2026",
-        "likes": 10,
+        "likes": 11,
         "retweets": 1
       },
       {
@@ -1150,37 +1150,43 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-        "url": "https://finnhub.io/api/news?id=bbbd43bc6454725a8574617bcede73d41327c94bb50fcbbfdd32f89ad5923cbb",
-        "datetime": 1797702781,
+        "headline": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+        "url": "https://finnhub.io/api/news?id=3c68e4945621eb72b3066acc0206b1f99165d66399c8e39bc58f86d2352fb302",
+        "datetime": 1797716102,
         "source": "Yahoo"
       },
       {
-        "headline": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
-        "url": "https://finnhub.io/api/news?id=ac84b2c5b2792a643b58b663ecb1cfc2594de7971e62f8f6d76f3fb3065d2929",
-        "datetime": 1797696002,
+        "headline": "“The big drawdown is coming” — Gareth Soloway on what to do now",
+        "url": "https://finnhub.io/api/news?id=0c14f20c6233029dab77e54ab2f0ebd4271438bae675d7d055c05d3c94fded68",
+        "datetime": 1797716001,
         "source": "Yahoo"
       },
       {
-        "headline": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
-        "url": "https://finnhub.io/api/news?id=a42ca4f7160c051def0964a4d61ba0492becb8f2488e73e46561f54eb2844f18",
-        "datetime": 1797695528,
+        "headline": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+        "url": "https://finnhub.io/api/news?id=5d709901d33f391ce1c2d981bd793afb4bab5f34337f8cdd71a371df8a91fa23",
+        "datetime": 1797714721,
         "source": "Yahoo"
       },
       {
-        "headline": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
-        "url": "https://finnhub.io/api/news?id=39a7665a2743631a5dc9c02a94c832595d4c98a6df6224a485cf3ad7d6d8987e",
-        "datetime": 1797694382,
+        "headline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+        "url": "https://finnhub.io/api/news?id=1ff8ffcd61937897d914008358725a85464c76a6d05489ba4428d98695486e77",
+        "datetime": 1797714492,
         "source": "Yahoo"
       },
       {
-        "headline": "Retiring in 2027? Your Last-Minute Checklist",
-        "url": "https://finnhub.io/api/news?id=063eb1c8eb0ef0797b389859b5c7b6dcf459e10027f6ef590f6e25da124e18dd",
-        "datetime": 1797694142,
+        "headline": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+        "url": "https://finnhub.io/api/news?id=4e93ab438a4f7fd30c2f8a918bfb2f00f0f8093ffaa9db4844dac867bdfefe7e",
+        "datetime": 1797713402,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
+      {
+        "headline": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+        "url": "https://finnhub.io/api/news?id=0a5f63edf1eefaf58993107b3234b638c3c46cdeca3263df437d9719e3bec8e3",
+        "datetime": 1797710845,
+        "source": "Yahoo"
+      },
       {
         "headline": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
         "url": "https://finnhub.io/api/news?id=6b4f4f7c4d35adbbdd05e5fad426576ffa48990f4f8028ed1713c771085fbf68",
@@ -1204,43 +1210,37 @@
         "url": "https://finnhub.io/api/news?id=14d9f2ba971b2090658e88ec74f8a5af85c3583a424f29d0afda115bbf53717f",
         "datetime": 1797692788,
         "source": "Yahoo"
-      },
-      {
-        "headline": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-        "url": "https://finnhub.io/api/news?id=c2ae0d0e578fd491749bbef8d8f0225c1735d6ea4cfd79c6e509c6022eba85a2",
-        "datetime": 1797688911,
-        "source": "Yahoo"
       }
     ],
     "TSLA": [
       {
-        "headline": "Tesla Can Cut $5 Off a Ride and “Still Come Out a Dollar Ahead” of Uber, Says Jim Cramer",
-        "url": "https://finnhub.io/api/news?id=b18c842ab8d473bb575e43cff65b55a0afa79deb2e43b6e52227e562479b063e",
-        "datetime": 1797701847,
+        "headline": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+        "url": "https://finnhub.io/api/news?id=3c68e4945621eb72b3066acc0206b1f99165d66399c8e39bc58f86d2352fb302",
+        "datetime": 1797716102,
         "source": "Yahoo"
       },
       {
-        "headline": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
-        "url": "https://finnhub.io/api/news?id=557282dabf352d061d9cfbfd917db16f44a64ff030d656bb73da66d33608b3c8",
-        "datetime": 1797700802,
+        "headline": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+        "url": "https://finnhub.io/api/news?id=4e93ab438a4f7fd30c2f8a918bfb2f00f0f8093ffaa9db4844dac867bdfefe7e",
+        "datetime": 1797713402,
         "source": "Yahoo"
       },
       {
-        "headline": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
-        "url": "https://finnhub.io/api/news?id=3cc32b9a259fa8275dcfbff068e91af2186c3447ef57d160d26a13d7d997c856",
-        "datetime": 1797694620,
+        "headline": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+        "url": "https://finnhub.io/api/news?id=0a5f63edf1eefaf58993107b3234b638c3c46cdeca3263df437d9719e3bec8e3",
+        "datetime": 1797710845,
         "source": "Yahoo"
       },
       {
-        "headline": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
-        "url": "https://finnhub.io/api/news?id=e9ebcc14ff4e3d39708f0169fbd8bcf31bf06df5ffba36fba45c285c53d0174e",
-        "datetime": 1797694591,
+        "headline": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
+        "url": "https://finnhub.io/api/news?id=364a2b296e16a1c5c9ac4ae3f2cf42149dd78a9c42103578f6f5b2dd9cd789c4",
+        "datetime": 1797708075,
         "source": "Yahoo"
       },
       {
-        "headline": "Lucid’s Technology Could Be More Valuable Than Its Current Vehicle Sales Suggest",
-        "url": "https://finnhub.io/api/news?id=89f4119309f0be3a8a1a5d4cc2683055d52923b41df52e1e240e3d18a4c6181e",
-        "datetime": 1797692598,
+        "headline": "All roads lead to Austin in the country's driverless era",
+        "url": "https://finnhub.io/api/news?id=a3c3f793faf6f493d0863f713cea762afcec023f09561b5db62035ddc86ea08e",
+        "datetime": 1797707826,
         "source": "Yahoo"
       }
     ],
