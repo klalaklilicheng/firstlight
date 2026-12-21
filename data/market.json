@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:02:19.840Z",
+  "updated_at": "2026-12-21T01:44:47.903Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 46381,
-      "change_pct": -1.67
+      "price": 45950,
+      "change_pct": -2.2
     },
     {
       "symbol": "ETH",
-      "price": 1536.7,
-      "change_pct": -1.49
+      "price": 1517.2,
+      "change_pct": -3.01
     },
     {
       "symbol": "SOL",
-      "price": 59.48,
-      "change_pct": -1.54
+      "price": 58.85,
+      "change_pct": -1.96
     },
     {
       "symbol": "HYPE",
-      "price": 66.99,
-      "change_pct": 0.57
+      "price": 66.6,
+      "change_pct": -0.06
     },
     {
       "symbol": "ZEC",
-      "price": 664.4,
-      "change_pct": -3.35
+      "price": 657.67,
+      "change_pct": -1.91
     },
     {
       "symbol": "TAO",
-      "price": 170.22,
-      "change_pct": -4.62
+      "price": 167.52,
+      "change_pct": -5.68
     },
     {
       "symbol": "SKY",
-      "price": 1019.48,
-      "change_pct": -3.69
+      "price": 997,
+      "change_pct": -7.88
     },
     {
       "symbol": "AAVE",
-      "price": 94.44,
-      "change_pct": -1.6
+      "price": 93.26,
+      "change_pct": -3.39
     },
     {
       "symbol": "BNB",
-      "price": 450.84,
-      "change_pct": -0.77
+      "price": 447.21,
+      "change_pct": -1.22
     },
     {
       "symbol": "NEAR",
-      "price": 2.33,
-      "change_pct": -4.22
+      "price": 2.27,
+      "change_pct": -5.74
     },
     {
       "symbol": "DOGE",
-      "price": 0.04882098,
-      "change_pct": -2.44
+      "price": 0.04811522,
+      "change_pct": -3.36
     },
     {
       "symbol": "SPACEX",
-      "price": 128.24,
-      "change_pct": -0.4
+      "price": 128.14,
+      "change_pct": -0.77
     }
   ],
   "earnings": {
@@ -256,10 +256,11 @@
     },
     "RKLB": {
       "next": {
-        "date": "2027-02-18",
+        "date": "2027-02-24",
         "quarter": 4,
         "year": 2026,
-        "is_estimate": true
+        "eps_estimate": -0.0403,
+        "revenue_estimate": 287438233
       },
       "history": [
         {
@@ -299,10 +300,11 @@
     },
     "CRCL": {
       "next": {
-        "date": "2027-02-18",
+        "date": "2027-02-23",
         "quarter": 4,
         "year": 2026,
-        "is_estimate": true
+        "eps_estimate": 0.0835,
+        "revenue_estimate": 737244647
       },
       "history": [
         {
@@ -428,10 +430,11 @@
     },
     "LKNCY": {
       "next": {
-        "date": "2027-02-18",
+        "date": "2027-02-24",
         "quarter": 4,
         "year": 2026,
-        "is_estimate": true
+        "eps_estimate": 3.2759,
+        "revenue_estimate": 16521166628
       },
       "history": [
         {
@@ -471,6 +474,15 @@
     }
   },
   "news": [
+    {
+      "headline": "美国参议院确认 SEC 和 CFTC 提名人将对加密货币规则拥有发言权",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "datetime": 1797805287,
+      "category": "crypto",
+      "related": ""
+    },
     {
       "headline": "Hodler’s Digest 2026：人工智能启示录，比特币周期被证明是正确的，特朗普胜过一切",
       "summary": "这是充满期望和梦想破灭的一年，比特币和加密货币行业现在正在为生存而战。霍德勒文摘 2026 年回顾。",
@@ -517,7 +529,7 @@
       "related": ""
     },
     {
-      "headline": "沙特领导的联军表示，伊朗支持的胡塞武装袭击了吉达天然气公司",
+      "headline": "沙特领导的联盟表示，伊朗支持的胡塞武装袭击了吉达天然气公司",
       "summary": "该联盟表示，无人机袭击了沙特阿拉伯西部港口城市吉达的液化石油气公司 Khazeen。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -617,7 +629,7 @@
     },
     {
       "headline": "年近 30 的 Z 世代感觉自己已经做好了成长的准备。世界会允许他们吗？",
-      "summary": "CNBC Make It 向 500 多名即将年满 30 岁的 Z 世代询问了“成年期”是否像他们想象的那样。",
+      "summary": "CNBC Make It 询问了超过 500 名即将年满 30 岁的 Z 世代，询问“成年期”是否像他们想象的那样。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/oldest-gen-zers-are-turning-30/",
       "datetime": 1797685802,
@@ -731,15 +743,6 @@
       "datetime": 1797628162,
       "category": "crypto",
       "related": ""
-    },
-    {
-      "headline": "法国议会通过2027年预算，不含稳定币互换税",
-      "summary": "另一项法案将对某些稳定币的掉期收益征税，并且如果自我托管持有量超过 50,000 欧元，则需要进行钱包报告。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1797626941,
-      "category": "crypto",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -751,7 +754,7 @@
       "company": "Anthropic",
       "news": [
         {
-          "headline": "加密多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
+          "headline": "加密货币多空：名为 Anthropic 的 IPO 前永续合约开盘价在 0.2% 以内",
           "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
           "datetime": 1797436800
         }
@@ -783,12 +786,12 @@
     }
   ],
   "btc_score": {
-    "score": 42.6,
+    "score": 42.3,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
     "daily_score": 13.9,
-    "weekly_score": 28.7,
-    "btc_price": 46415.7,
+    "weekly_score": 28.4,
+    "btc_price": 45990.2,
     "fear_greed": 8,
     "indicators": [
       {
@@ -877,15 +880,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 27.2,
+        "value": 27,
         "score": 12,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -69.2,
-        "score": 26,
+        "value": -97.1,
+        "score": 18,
         "weight": 4,
         "group": "weekly"
       }
@@ -1037,21 +1040,21 @@
         "text": "i walk back on the last line. the diff is not that dario hasn’t got caught, but that he holds a technology orders of mag more powerful than anything sbf had and his blast radius is all of humanity not just his own user base.",
         "url": "https://x.com/QwQiao/status/2134628715380297996",
         "time": "Sun Dec 20 12:35:19 +0000 2026",
-        "likes": 117,
+        "likes": 143,
         "retweets": 2
       },
       {
         "text": "i've been instinctively skeptical of dario since day one and i finally figured out why: i had seen him before. he was sbf.\n\n- dario and sbf both came out of ea/rationalist world with a highly quantitative background. smart guys who did the ev math and concluded they should",
         "url": "https://x.com/QwQiao/status/2134614853788528939",
         "time": "Sun Dec 20 11:40:15 +0000 2026",
-        "likes": 2605,
-        "retweets": 279
+        "likes": 2951,
+        "retweets": 319
       },
       {
         "text": "buffett said many years ago that his children will inherit “enough to do anything, not enough to do nothing”.\n\n$20m to each child is both reasonable and consistent with the above. sudden wealth syndrome is real — the personal and societal distortion is enormous watching ur net",
         "url": "https://x.com/QwQiao/status/2134308978632896517",
         "time": "Sat Dec 19 15:24:48 +0000 2026",
-        "likes": 155,
+        "likes": 157,
         "retweets": 6
       },
       {
@@ -1065,7 +1068,7 @@
         "text": "re: the 5-10 schools he didn’t give a full list but mentioned the truly tier 1 harvard mit stanford and good but inexpensive stem schools like georgia tech. feels directionally correct to me.",
         "url": "https://x.com/QwQiao/status/2133511835458379806",
         "time": "Thu Dec 17 10:37:14 +0000 2026",
-        "likes": 24,
+        "likes": 25,
         "retweets": 0
       }
     ],
@@ -1074,35 +1077,35 @@
         "text": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be.",
         "url": "https://x.com/saylor/status/2134721059106763048",
         "time": "Sun Dec 20 18:42:16 +0000 2026",
-        "likes": 3214,
-        "retweets": 393
+        "likes": 4387,
+        "retweets": 513
       },
       {
         "text": "https://t.co/gEzuYX32mD",
         "url": "https://x.com/saylor/status/2134667121783132490",
         "time": "Sun Dec 20 15:07:56 +0000 2026",
-        "likes": 4235,
-        "retweets": 779
+        "likes": 4974,
+        "retweets": 929
       },
       {
         "text": "An orange dot for Christmas. https://t.co/mWvotv4OuV",
         "url": "https://x.com/saylor/status/2134633377563341103",
         "time": "Sun Dec 20 12:53:51 +0000 2026",
-        "likes": 12481,
-        "retweets": 1049
+        "likes": 13433,
+        "retweets": 1112
       },
       {
         "text": "Stretch ($STRC) returned 9% over the past year, including dividends, and outperformed all seven ETFs in this comparison. The next closest was $SGOV at 4%. https://t.co/PxT1wNmUkS",
         "url": "https://x.com/saylor/status/2134339841882042787",
         "time": "Sat Dec 19 17:27:27 +0000 2026",
-        "likes": 3953,
-        "retweets": 337
+        "likes": 4050,
+        "retweets": 341
       },
       {
         "text": "They’ll remember who stayed. https://t.co/7OnLDWOun8",
         "url": "https://x.com/saylor/status/2133578529522769931",
         "time": "Thu Dec 17 15:02:16 +0000 2026",
-        "likes": 4970,
+        "likes": 4974,
         "retweets": 486
       }
     ],
@@ -1145,11 +1148,166 @@
     ]
   },
   "portfolio_news": {
-    "NVDA": [],
-    "GOOG": [],
-    "TSLA": [],
-    "CRCL": [],
-    "LKNCY": [],
+    "NVDA": [
+      {
+        "headline": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+        "url": "https://finnhub.io/api/news?id=5c6f57eac66058aa86e82dbf9449542cee6fa5ad35c4f3ab2fd2830453d23659",
+        "datetime": 1797808032,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+        "url": "https://finnhub.io/api/news?id=ebb3e3f6886667c2983c45f56f3edc142cbaca377dde456eb5bc0e7cfc655541",
+        "datetime": 1797801602,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+        "url": "https://finnhub.io/api/news?id=015ee9f791fb315cea44be34ebe2e0104cf0800343cfb1bbe914d1e738e76833",
+        "datetime": 1797800823,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+        "url": "https://finnhub.io/api/news?id=89fd82de961381003e5321b1462e9eeb43f522353c68b5c3764d6658b64d259b",
+        "datetime": 1797799802,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+        "url": "https://finnhub.io/api/news?id=4c833c9bb2063643ddfaed64a0c4fc6a406ad192e5d8b9072130662f8b76f1af",
+        "datetime": 1797799622,
+        "source": "Yahoo"
+      }
+    ],
+    "GOOG": [
+      {
+        "headline": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+        "url": "https://finnhub.io/api/news?id=e582fb952bb4b75a9270f8a48aa5376f7767e758c2e73fbf4e684ecf0219609e",
+        "datetime": 1797800695,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
+        "url": "https://finnhub.io/api/news?id=c8a55463d425909b403ea88877d0caa6bdcce219921af2ac634f5a13b0c701ac",
+        "datetime": 1797798075,
+        "source": "SeekingAlpha"
+      },
+      {
+        "headline": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+        "url": "https://finnhub.io/api/news?id=e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329",
+        "datetime": 1797787707,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+        "url": "https://finnhub.io/api/news?id=f42ba4ddab5a73299ba7f9ce34564bff6b6fa6c1c750fae65a8a33bb1497b39e",
+        "datetime": 1797781821,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+        "url": "https://finnhub.io/api/news?id=b65f6e22cedb16f8fa5093f96e44d79db7c3bbda3ed47458a75c3424cea69fc8",
+        "datetime": 1797781110,
+        "source": "Yahoo"
+      }
+    ],
+    "TSLA": [
+      {
+        "headline": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+        "url": "https://finnhub.io/api/news?id=5c6f57eac66058aa86e82dbf9449542cee6fa5ad35c4f3ab2fd2830453d23659",
+        "datetime": 1797808032,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+        "url": "https://finnhub.io/api/news?id=181953291f9203a41d8eb3640e118db4cf67efad9820ca47c25fc8ef795e431d",
+        "datetime": 1797807124,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+        "url": "https://finnhub.io/api/news?id=8039216d7420106d05900c8de59f86441b07d94fb8f14a11a511220d56a7a5b3",
+        "datetime": 1797794459,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+        "url": "https://finnhub.io/api/news?id=e956da5fffecdba0b5605566828d0811a65ffb4440d49e29620f508150993329",
+        "datetime": 1797787707,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
+        "url": "https://finnhub.io/api/news?id=f16da315ea8ea25374006fcd1ef1b14bb752b5e55d421612fdd11bd5004b55cd",
+        "datetime": 1797784981,
+        "source": "Yahoo"
+      }
+    ],
+    "CRCL": [
+      {
+        "headline": "Circle Internet Group (CRCL) Could Be 48% Undervalued After Palantir Quicknode Partnership",
+        "url": "https://finnhub.io/api/news?id=db3662bf940eb79763b4636a71836d45dc3abcc86da3bdd1ed6e794c5868cd81",
+        "datetime": 1797782905,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
+        "url": "https://finnhub.io/api/news?id=d24c50b8b27dbc12d3a029b7cf38b4c7aad9b03b572ef5594d66d3c8246fc96d",
+        "datetime": 1797779251,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Circle Internet Group (CRCL) Stock Gets Fair Value Trim As Analysts Weigh USDC Risks",
+        "url": "https://finnhub.io/api/news?id=d2c0d0faddabf3e433169975d18c42797d7f9d2b27437eba35b3beeea1264001",
+        "datetime": 1797775729,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
+        "url": "https://finnhub.io/api/news?id=a0844078abff84430fb93e071c497192f7fe4bf7b6910fc6639cd7a28c29cc15",
+        "datetime": 1797700929,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Cathie Wood and 2 Other Big Funds Bought Circle Internet Last Quarter. It’s Down 44% Since. Time to Buy?",
+        "url": "https://finnhub.io/api/news?id=900c2bb0892dc0ad5e004a9ffc114e31aab5a3d2d5bbfc5cfda11e6c849e8e1d",
+        "datetime": 1797675058,
+        "source": "Yahoo"
+      }
+    ],
+    "LKNCY": [
+      {
+        "headline": "New Strong Buy Stocks for December 18th",
+        "url": "https://finnhub.io/api/news?id=4dbf3af8911ceafda7e510f992d3b4585849867bf29211e330b4161b3331add8",
+        "datetime": 1797596760,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Best Value Stocks to Buy for December 18th",
+        "url": "https://finnhub.io/api/news?id=dff5a855440be2cfbc9ae744f92adebd5c88566e7abf2ff2c328c16b1886436e",
+        "datetime": 1797596280,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Are Consumer Staples Stocks Lagging  Luckin Coffee (LKNCY) This Year?",
+        "url": "https://finnhub.io/api/news?id=8eab1f41b7b163f17b59e18004b817da86113909af4d428d2084190890d86f3b",
+        "datetime": 1797514802,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "LKNCY vs. MNST: Which Stock Is the Better Value Option?",
+        "url": "https://finnhub.io/api/news?id=53ac113ed13a606510d844292fd8212eb05baebeeeb39e478dca30ebc180ff18",
+        "datetime": 1797349204,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "New Strong Buy Stocks for December 15th",
+        "url": "https://finnhub.io/api/news?id=3fec33ae4aaab11312b94fa81959819c4f4c26eb0760f44bc30bf9339e5a3627",
+        "datetime": 1797328740,
+        "source": "Yahoo"
+      }
+    ],
     "BTC": [
       {
         "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -1273,6 +1431,12 @@
     ],
     "NEAR": [
       {
+        "headline": "PEARL is live on  \n\nBuy, hold, and perp confidentially in the same account you hold BTC, NEAR and stables.\n\nPowered by @hyperliquidX &amp; @tradexyz",
+        "url": "https://x.com/NEARProtocol/status/2134773544362078465",
+        "datetime": 1797804649,
+        "source": "@NEARProtocol"
+      },
+      {
         "headline": "USDY holders don’t own the underlying US Treasuries. You could lose your entire investment. Issuer eligibility and geographical restrictions apply.",
         "url": "https://x.com/NEARProtocol/status/2134456876230385851",
         "datetime": 1797729150,
@@ -1282,12 +1446,6 @@
         "headline": "USDY is live on \n\n@Ondo tokenized note, secured by short-term US Treasuries and bank deposits. Yield accrues while you hold.\n\nSame account as your BTC, NEAR and stables. Confidential by default.",
         "url": "https://x.com/NEARProtocol/status/2134456872438546805",
         "datetime": 1797729149,
-        "source": "@NEARProtocol"
-      },
-      {
-        "headline": "NEAR's 2026, in one read.\n\n$45B+ through NEAR Intents. Private Al at scale. Post-quantum signing on mainnet.\n\nAnd why 2027 is about putting it all to work👇",
-        "url": "https://x.com/NEARProtocol/status/2134348792434712813",
-        "datetime": 1797703381,
         "source": "@NEARProtocol"
       }
     ],
