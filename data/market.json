@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:07:07.694Z",
+  "updated_at": "2026-12-24T09:41:52.065Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -58,70 +58,70 @@
     },
     {
       "symbol": "LKNCY",
-      "price": 36.26,
-      "change_pct": 0.86
+      "price": 36.14,
+      "change_pct": -0.33
     }
   ],
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 47179,
-      "change_pct": 0.87
+      "price": 48184,
+      "change_pct": 2.19
     },
     {
       "symbol": "ETH",
-      "price": 1533.24,
-      "change_pct": 1.64
+      "price": 1568.95,
+      "change_pct": 3.34
     },
     {
       "symbol": "SOL",
-      "price": 59.15,
-      "change_pct": 1.48
+      "price": 60.44,
+      "change_pct": 2.61
     },
     {
       "symbol": "HYPE",
-      "price": 68.42,
-      "change_pct": 3.2
+      "price": 69.76,
+      "change_pct": 5.24
     },
     {
       "symbol": "ZEC",
-      "price": 708.99,
-      "change_pct": -4.57
+      "price": 741.79,
+      "change_pct": 3.91
     },
     {
       "symbol": "TAO",
-      "price": 169.22,
-      "change_pct": 5.46
+      "price": 170.35,
+      "change_pct": 4.28
     },
     {
       "symbol": "SKY",
-      "price": 1016.35,
-      "change_pct": 2.77
+      "price": 1018.96,
+      "change_pct": 1.86
     },
     {
       "symbol": "AAVE",
-      "price": 92.58,
-      "change_pct": 2.76
+      "price": 94.14,
+      "change_pct": 3.57
     },
     {
       "symbol": "BNB",
-      "price": 453.85,
-      "change_pct": 0.75
+      "price": 462.47,
+      "change_pct": 2.72
     },
     {
       "symbol": "NEAR",
-      "price": 2.21,
-      "change_pct": 2.16
+      "price": 2.26,
+      "change_pct": 4.34
     },
     {
       "symbol": "DOGE",
-      "price": 0.0498011,
-      "change_pct": 0.75
+      "price": 0.050471,
+      "change_pct": 1.34
     },
     {
       "symbol": "SPACEX",
-      "price": 128.66,
-      "change_pct": 3.02
+      "price": 130.91,
+      "change_pct": 4.26
     }
   ],
   "earnings": {
@@ -472,6 +472,78 @@
   },
   "news": [
     {
+      "headline": "比特币和亚洲股市在中美贸易休战中迎来圣诞欢乐",
+      "summary": "在美国和中国将贸易休战期延长六个月后，比特币和亚洲股市小幅走高，缓解了对新一轮关税上调的担忧。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798103288,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "比特币从 60,000 美元暴跌后，呈“紧密三角形”盘旋。接下来会发生什么",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "datetime": 1798098072,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "实验性加密项目正在放弃小数，让矿工训练人工智能",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "datetime": 1798092738,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "拟议的比特币量子修复可能会收取超过 1% 的小额余额费用",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "datetime": 1798091983,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "自 9 月份以来，SOL Strategies 已出售 35% 的 Solana 代币，以保证向贷方付款",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "datetime": 1798090095,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "超过 70% 的受访韩国银行、经纪商关注稳定币交易",
+      "summary": "韩国银行的一项调查还发现，约 40% 的受访者计划增加对加密货币交易所的股权投资。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798086425,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "新加坡警方与 Tether 在 6 小时内追回被盗加密货币 380 万美元",
+      "summary": "Tether 今年冻结了超过 37 亿美元的非法资产。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798080787,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "以太坊正在超越比特币：2027 年的 4 个催化剂，但只有 2 个有确定的日期",
+      "summary": "<p dir=\"ltr\">周三晚间，以太币交易价格约为 1,520 美元，比特币价格接近 47,000 美元。美国现货以太基金周二损失约 3300 万美元，结束了连续三个交易日的资金流入，因此基金需求尚未证实以太坊的相对强势。一月份的日期已经公开几周了，这让我",
+      "source": "Forexlive",
+      "url": "https://investinglive.com/cryptocurrency/ether-is-outpacing-bitcoin-4-catalysts-for-2027-but-only-2-have-firm-dates/",
+      "datetime": 1798078496,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "Evernode 因黑客攻击而关闭并重新启动，警告不要购买 EVR",
       "summary": "Evernode表示，其智能合约缺乏紧急暂停功能，迫使他们不得不关闭网络。",
       "source": "Cointelegraph",
@@ -598,15 +670,6 @@
       "related": ""
     },
     {
-      "headline": "比特币回吐了昨天的涨幅。买家能否守住突破点？",
-      "summary": "<p>比特币昨天飙升，突破了上方趋势线，并延伸至本周早些时候的高点 47,444 美元之上。这一势头将价格推至 49,537 美元，卖家倾向于 50,000 美元的自然阻力位和 11 月下跌的 38.2% 回撤位",
-      "source": "Forexlive",
-      "url": "https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/",
-      "datetime": 1798035870,
-      "category": "crypto",
-      "related": ""
-    },
-    {
       "headline": "周三股市最值得关注的 10 件事",
       "summary": "11 月 PCE 数据比预期更热。",
       "source": "CNBC",
@@ -643,7 +706,7 @@
       "related": ""
     },
     {
-      "headline": "XRP 在一个月内下跌 19%，卖家在币安上保持优势",
+      "headline": "XRP 一个月内下跌 19%，卖家在币安上保持优势",
       "summary": "",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
@@ -652,7 +715,7 @@
       "related": ""
     },
     {
-      "headline": "一类新型药物可能会重塑一种常见血癌的治疗方法。强生 (J&J) 处于领先地位",
+      "headline": "一类新型药物可能会重塑常见血癌的治疗方法。强生 (J&J) 处于领先地位",
       "summary": "强生公司的实验药物 ramantamig 是第一个进入多发性骨髓瘤后期开发的三特异性药物。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
@@ -661,7 +724,7 @@
       "related": ""
     },
     {
-      "headline": "AI进入语音时代 OpenAI、Anthropic、Meta 争夺用户",
+      "headline": "AI进入语音时代，OpenAI、Anthropic、Meta争夺用户",
       "summary": "人工智能开发人员押注他们可以让用户和企业相信他们的新语音功能值得付费。",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
@@ -675,69 +738,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "datetime": 1798026368,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "随着 106 亿美元到期日临近，比特币交易员坚持对冲至 35,000 美元",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "datetime": 1798023930,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "今年圣诞节如何在一场快乐的加密货币审讯中幸存下来",
-      "summary": "四位加密货币内部人士帮助解决有关比特币损失、量子威胁、华尔街和赌博等尴尬的圣诞晚餐问题。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798023600,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "法国工作组希望巴黎到 2030 年成为代币化股票中心",
-      "summary": "该提案将要求欧盟国家协调对代币化证券的法律认可，并使股东能够在链上行使其权利。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798022696,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "比特币在人为量子审查后反弹至 4.9 万美元后回吐涨幅",
-      "summary": "在 Anthropic 发布了对比特币开发人员向钱包添加抗量子备份签名的提案进行人工智能辅助审查后，比特币价格突破了 49,000 美元。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798018694,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "中国再次对比特币挖矿采取行动，这次的目标是钻机生产",
-      "summary": "中国提出的加密货币挖矿定义还将涵盖矿机的存储和维修以及矿池运营。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798016417,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "克劳德对比特币量子防御及其发现的差距的评论",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "datetime": 1798008182,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "以太坊在量子计算机中生存的计划有利于其最大的 ETH 质押者",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "datetime": 1798005751,
       "category": "crypto",
       "related": ""
     }
@@ -755,11 +755,6 @@
           "headline": "为什么吉姆·克莱默 (Jim Cramer) 热衷于拥有埃隆·马斯克 (Elon Musk) 的 SpaceX",
           "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
           "datetime": 1797961952
-        },
-        {
-          "headline": "SpaceX因液压销故障推迟星际飞船发射",
-          "url": "https://www.bloomberg.com/news/articles/2026-05-21/spacex-delays-starship-rocket-launch-after-uncovering-issue",
-          "datetime": 1797948616
         }
       ]
     },
@@ -767,7 +762,7 @@
       "company": "Anthropic",
       "news": [
         {
-          "headline": "AI进入语音时代 OpenAI、Anthropic、Meta 争夺用户",
+          "headline": "AI进入语音时代，OpenAI、Anthropic、Meta争夺用户",
           "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
           "datetime": 1798027201
         },
@@ -777,7 +772,7 @@
           "datetime": 1798018694
         },
         {
-          "headline": "Anthropic 的 Claude 对密码学升级发表了好话，比特币跃升至 48,000 美元",
+          "headline": "Anthropic 的 Claude 对密码学升级有好话要说，比特币跃升至 48,000 美元",
           "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
           "datetime": 1797977069
         }
@@ -792,7 +787,7 @@
           "datetime": 1798036442
         },
         {
-          "headline": "AI进入语音时代 OpenAI、Anthropic、Meta 争夺用户",
+          "headline": "AI进入语音时代，OpenAI、Anthropic、Meta争夺用户",
           "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
           "datetime": 1798027201
         },
@@ -825,12 +820,12 @@
     }
   ],
   "btc_score": {
-    "score": 42.5,
+    "score": 43,
     "level": "偏恐慌",
     "suggestion": "市场偏冷，可适度布局",
     "daily_score": 14,
-    "weekly_score": 28.5,
-    "btc_price": 47184.5,
+    "weekly_score": 29,
+    "btc_price": 48250.6,
     "fear_greed": 9,
     "indicators": [
       {
@@ -905,8 +900,8 @@
       },
       {
         "name": "365日均线倍数",
-        "value": 0.65,
-        "score": 10,
+        "value": 0.67,
+        "score": 11,
         "weight": 6,
         "group": "weekly"
       },
@@ -919,15 +914,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 28.4,
-        "score": 14,
+        "value": 29.9,
+        "score": 17,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -97,
-        "score": 18,
+        "value": -77.8,
+        "score": 24,
         "weight": 4,
         "group": "weekly"
       }
@@ -1043,13 +1038,13 @@
         "url": "https://x.com/cburniske/status/2133671698755170353",
         "time": "Thu Dec 17 21:12:29 +0000 2026",
         "likes": 781,
-        "retweets": 74
+        "retweets": 75
       },
       {
         "text": "$ZEC's performance following this upgrade will be informative for other networks as they proceed along their PQAI upgrade path. So far, $ZECUSD and $ZECBTC have merely come into support, we'll see where the 1W charts close. https://t.co/sh64o1aL11",
         "url": "https://x.com/cburniske/status/2133343309838070270",
         "time": "Wed Dec 16 23:27:35 +0000 2026",
-        "likes": 479,
+        "likes": 478,
         "retweets": 41
       },
       {
@@ -1072,7 +1067,7 @@
         "text": "did ppl really not know that zcash runs the most sophisticated cryptography ever deployed?\n\nwell now that u do, might make sense just to get some in case it catches on",
         "url": "https://x.com/QwQiao/status/2135473945629663656",
         "time": "Tue Dec 22 20:33:58 +0000 2026",
-        "likes": 400,
+        "likes": 402,
         "retweets": 32
       },
       {
@@ -1109,36 +1104,36 @@
         "text": "Going up, Laura. https://t.co/higu1ONDIp",
         "url": "https://x.com/saylor/status/2135788432920117507",
         "time": "Wed Dec 23 17:23:38 +0000 2026",
-        "likes": 7133,
-        "retweets": 638
+        "likes": 9073,
+        "retweets": 796
       },
       {
         "text": "Credit to @AlexesNakamoto for the original video. The Bitcoin legal department insisted on the final line.",
         "url": "https://x.com/saylor/status/2135788434447093980",
         "time": "Wed Dec 23 17:23:38 +0000 2026",
-        "likes": 677,
-        "retweets": 36
+        "likes": 771,
+        "retweets": 42
       },
       {
         "text": "It was a hard year to own credit. Five of these seven widely traded ETFs lost money, even after counting dividends. Stretch ($STRC) led them all, by an average of 1,200 basis points. https://t.co/uIB5iLX2Uj",
         "url": "https://x.com/saylor/status/2135742196552990724",
         "time": "Wed Dec 23 14:19:54 +0000 2026",
-        "likes": 3780,
-        "retweets": 342
+        "likes": 4179,
+        "retweets": 369
       },
       {
         "text": "Point every watt humanity produces at one of Satoshi's keys and the best known classical attack would still need about 20 billion years. The Sun has about 5 billion left. Classical computers are not strong enough, not smart enough and not fast enough to threaten Bitcoin.",
         "url": "https://x.com/saylor/status/2135080794108420303",
         "time": "Mon Dec 21 18:31:43 +0000 2026",
-        "likes": 7365,
-        "retweets": 964
+        "likes": 7373,
+        "retweets": 965
       },
       {
         "text": "Strategy has acquired 1,500 $BTC and repurchased $328M of $STRC. As of 12/20/26, we hold 855,000 BTC and $4.7B of USD Assets. $MSTR https://t.co/heI2LZW48g",
         "url": "https://x.com/saylor/status/2134998301967872127",
         "time": "Mon Dec 21 13:03:56 +0000 2026",
-        "likes": 14518,
-        "retweets": 1580
+        "likes": 14522,
+        "retweets": 1581
       }
     ],
     "viktorfischer": [
@@ -1146,7 +1141,7 @@
         "text": "Did Europe finally wake up? 💶🇪🇺😁",
         "url": "https://x.com/viktorfischer/status/2135756971294818475",
         "time": "Wed Dec 23 15:18:37 +0000 2026",
-        "likes": 13,
+        "likes": 14,
         "retweets": 1
       },
       {
@@ -1182,69 +1177,87 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-        "url": "https://finnhub.io/api/news?id=598dfe29188a577d232f2995342719c005ac879bc101e5e76186422e685e58e9",
-        "datetime": 1798072293,
+        "headline": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
+        "url": "https://finnhub.io/api/news?id=173caefb0a80506d033960c7151a2fa771b8296a5fa912a40ed493519db282fa",
+        "datetime": 1798097987,
         "source": "Yahoo"
       },
       {
-        "headline": "Why Hub Group Stock Dived by Almost 12% Today",
-        "url": "https://finnhub.io/api/news?id=9112f8b840af2ae1615deb9a09a540277b9512ecb4df685d4b7bf3503684d52f",
-        "datetime": 1798072291,
+        "headline": "Could Nvidia Stock Really Fall to $62 a Share?",
+        "url": "https://finnhub.io/api/news?id=91fcfafb0230713efabcf923225ad5f5c48e453f8340768d1f0b66dd237a76db",
+        "datetime": 1798097821,
         "source": "Yahoo"
       },
       {
-        "headline": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
-        "url": "https://finnhub.io/api/news?id=1b575b6c0664781fa2f2a96ecde28ae6cfbec7da587a3811ad5500546f7ae0ae",
-        "datetime": 1798070599,
+        "headline": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
+        "url": "https://finnhub.io/api/news?id=ac06b71b8fbce73f7cf8694cbc2649cddddcba49e1d0c61e24aba97ebc81d75a",
+        "datetime": 1798094564,
         "source": "Yahoo"
       },
       {
-        "headline": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
-        "url": "https://finnhub.io/api/news?id=f96c582627b705fe463c2c306737890be8b0ba18844bec655ba0ac51ea05bf83",
-        "datetime": 1798070138,
+        "headline": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+        "url": "https://finnhub.io/api/news?id=de74cc4c8edf5baaad6f94d1ac706e2c7b6f107c87ebd50a3d43a68d2efa483c",
+        "datetime": 1798093035,
         "source": "Yahoo"
       },
       {
-        "headline": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-        "url": "https://finnhub.io/api/news?id=80a39fe61c236bcbb6e7f8c6a177464f44590991c9dc64f1dd20f95a837f0caf",
-        "datetime": 1798068901,
+        "headline": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+        "url": "https://finnhub.io/api/news?id=6f361919afc101eb87d99e4aa11a9489f820e5e0bec9511303c1554d1bf9b243",
+        "datetime": 1798092598,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
       {
-        "headline": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-        "url": "https://finnhub.io/api/news?id=14217db1c822bfcf808736a13a10aef9ce845a3f0386b478e004ca1140ac29b7",
-        "datetime": 1798069160,
+        "headline": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+        "url": "https://finnhub.io/api/news?id=9852256a2a8d6e4dd7af0d7dd0f0dc06ccf7a7dff3cda8288848cf1fd434a2be",
+        "datetime": 1798094942,
         "source": "Yahoo"
       },
       {
-        "headline": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-        "url": "https://finnhub.io/api/news?id=677bda5a15b03d5cb0154ef71cba7b47d987be99e41b6d678654eb9344c13509",
-        "datetime": 1798064800,
+        "headline": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+        "url": "https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788",
+        "datetime": 1798084904,
+        "source": "SeekingAlpha"
+      },
+      {
+        "headline": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+        "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84",
+        "datetime": 1798079811,
         "source": "Yahoo"
       },
       {
-        "headline": "How Solid Is First Solar's 58% Margin?",
-        "url": "https://finnhub.io/api/news?id=4c011ea849cb5c44b4b0e3efabfed059ad60e8c0787c24d917bc1d5561e7b670",
-        "datetime": 1798062236,
+        "headline": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+        "url": "https://finnhub.io/api/news?id=9029780a787882aaee6ee1e868a738296c2d3b7bce02975f400c23ad640cee57",
+        "datetime": 1798077771,
         "source": "Yahoo"
       },
       {
-        "headline": "Alphabet's Waymo Faces $2.5 Million California Penalty",
-        "url": "https://finnhub.io/api/news?id=0913de336a04ebde98dd82a01a2f03c6903c55361b83376ef48b7e5d09545f0e",
-        "datetime": 1798060462,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "Leaving Nvidia? What To Decide About Your Company Stock",
-        "url": "https://finnhub.io/api/news?id=44cd51c87f15113e042f13b8c078492e99ee86275e7dcbbeb0d8f4201f9a8aab",
-        "datetime": 1798057803,
+        "headline": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+        "url": "https://finnhub.io/api/news?id=850ea28cf4d788ba08caf93fb03828bb12aa8eca57b0638d12ca1832d4425342",
+        "datetime": 1798075202,
         "source": "Yahoo"
       }
     ],
     "TSLA": [
+      {
+        "headline": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
+        "url": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72",
+        "datetime": 1798093178,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the Number That Would Change My Mind About the Stock.",
+        "url": "https://finnhub.io/api/news?id=6127d6ef700a89153060972655f0f605005b023d98af1358542ba6a0772d6bd3",
+        "datetime": 1798085102,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "Elon Musk May be Pulling the Plug on Tesla’s Cybertruck, but Prices of Used Models Have Soared 21% in Three Months to Above $97,000",
+        "url": "https://finnhub.io/api/news?id=f506bc6554c46dc69f6c9bf201ec7faf3cd5a4fb865b64e942512337e821b32e",
+        "datetime": 1798083006,
+        "source": "Yahoo"
+      },
       {
         "headline": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
         "url": "https://finnhub.io/api/news?id=14217db1c822bfcf808736a13a10aef9ce845a3f0386b478e004ca1140ac29b7",
@@ -1255,24 +1268,6 @@
         "headline": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
         "url": "https://finnhub.io/api/news?id=5e359869b877e61db7b120a0194f0190ed61e5a9b1b93f198df09dc8af31f146",
         "datetime": 1798068080,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "Tesla buyers face surprising shift in year-end deals",
-        "url": "https://finnhub.io/api/news?id=4317d84dc650bc4e83aea38d23dbabd1b7c51d87721b74e353e5a02ec9dfed75",
-        "datetime": 1798067820,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "Did Tesla Really Sell 75% of Its Bitcoin?",
-        "url": "https://finnhub.io/api/news?id=2018ea2c310e2a2177ae3c9ca39098a87162b311b79730dbad442e0b313252ce",
-        "datetime": 1798065543,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
-        "url": "https://finnhub.io/api/news?id=654013d5066e742627c336dd2fddd647b0cb0df224561738b822da97bab72208",
-        "datetime": 1798065333,
         "source": "Yahoo"
       }
     ],
@@ -1342,34 +1337,34 @@
     ],
     "BTC": [
       {
+        "headline": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+        "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1798103288,
+        "source": "Cointelegraph"
+      },
+      {
+        "headline": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+        "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+        "datetime": 1798098072,
+        "source": "CoinDesk"
+      },
+      {
+        "headline": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+        "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+        "datetime": 1798091983,
+        "source": "CoinDesk"
+      },
+      {
+        "headline": "Ether is outpacing bitcoin: 4 catalysts for 2027, but only 2 have firm dates",
+        "url": "https://investinglive.com/cryptocurrency/ether-is-outpacing-bitcoin-4-catalysts-for-2027-but-only-2-have-firm-dates/",
+        "datetime": 1798078496,
+        "source": "Forexlive"
+      },
+      {
         "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
         "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
         "datetime": 1798048093,
         "source": "CNBC"
-      },
-      {
-        "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1798047618,
-        "source": "Cointelegraph"
-      },
-      {
-        "headline": "Bitcoin retraces yesterday's gains. Can buyers hold the break points?",
-        "url": "https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/",
-        "datetime": 1798035870,
-        "source": "Forexlive"
-      },
-      {
-        "headline": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
-        "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-        "datetime": 1798030581,
-        "source": "CoinDesk"
-      },
-      {
-        "headline": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-        "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-        "datetime": 1798023930,
-        "source": "CoinDesk"
       }
     ],
     "ETH": [
@@ -1396,38 +1391,20 @@
         "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
         "datetime": 1797857368,
         "source": "CoinDesk"
-      },
-      {
-        "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-        "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1797757500,
-        "source": "Cointelegraph"
       }
     ],
     "SOL": [
+      {
+        "headline": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+        "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+        "datetime": 1798090095,
+        "source": "CoinDesk"
+      },
       {
         "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
         "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1797881126,
         "source": "Cointelegraph"
-      },
-      {
-        "headline": "Solana apps out-earned every other chain in 10 of 11 months of 2026.\n\nThe full year, measured by @birdeye_data 👇",
-        "url": "https://x.com/solana/status/2135836355255325036",
-        "datetime": 1798058043,
-        "source": "@solana"
-      },
-      {
-        "headline": "GTA: Solana City",
-        "url": "https://x.com/solana/status/2135722098022887744",
-        "datetime": 1798030802,
-        "source": "@solana"
-      },
-      {
-        "headline": "You should probably follow Solana on Instagram",
-        "url": "https://x.com/solana/status/2135722098308071633",
-        "datetime": 1798030802,
-        "source": "@solana"
       }
     ],
     "AAVE": [
@@ -1506,12 +1483,6 @@
         "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
         "datetime": 1797961952,
         "source": "CNBC"
-      },
-      {
-        "headline": "SpaceX delays starship launch on hydraulic pin malfunction",
-        "url": "https://www.bloomberg.com/news/articles/2026-05-21/spacex-delays-starship-rocket-launch-after-uncovering-issue",
-        "datetime": 1797948616,
-        "source": "Bloomberg"
       }
     ]
   }
