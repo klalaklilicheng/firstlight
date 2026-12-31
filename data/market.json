@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:17:27.209Z",
+  "updated_at": "2026-12-31T11:47:47.325Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 50752,
-      "change_pct": 5.18
+      "price": 51037,
+      "change_pct": 4.55
     },
     {
       "symbol": "ETH",
-      "price": 1639.59,
-      "change_pct": 6
+      "price": 1639.92,
+      "change_pct": 3.55
     },
     {
       "symbol": "SOL",
-      "price": 61.17,
-      "change_pct": 2.92
+      "price": 61.27,
+      "change_pct": 1.18
     },
     {
       "symbol": "HYPE",
-      "price": 68.84,
-      "change_pct": 5.84
+      "price": 71.61,
+      "change_pct": 9.95
     },
     {
       "symbol": "ZEC",
-      "price": 986.84,
-      "change_pct": 12.23
+      "price": 1060.55,
+      "change_pct": 11.88
     },
     {
       "symbol": "TAO",
-      "price": 155.9,
-      "change_pct": -14.19
+      "price": 155.7,
+      "change_pct": -0.26
     },
     {
       "symbol": "SKY",
-      "price": 1000.94,
-      "change_pct": 2.87
+      "price": 989.3,
+      "change_pct": -1.26
     },
     {
       "symbol": "AAVE",
-      "price": 97.9,
-      "change_pct": 8.28
+      "price": 96.86,
+      "change_pct": 4.01
     },
     {
       "symbol": "BNB",
-      "price": 473.26,
-      "change_pct": 3.68
+      "price": 474.32,
+      "change_pct": 2.75
     },
     {
       "symbol": "NEAR",
       "price": 2.65,
-      "change_pct": 15.9
+      "change_pct": 8.17
     },
     {
       "symbol": "DOGE",
-      "price": 0.04765062,
-      "change_pct": 3.33
+      "price": 0.04790848,
+      "change_pct": 1.97
     },
     {
       "symbol": "SPACEX",
-      "price": 128.54,
-      "change_pct": -2.1
+      "price": 128.27,
+      "change_pct": -2.54
     }
   ],
   "earnings": {
@@ -472,20 +472,65 @@
   },
   "news": [
     {
+      "headline": "比特币活跃地址一周内下降 11% 至 2019 年以来最低",
+      "summary": "尽管圣诞节期间每日交易数量增长了 37%，但比特币交易费用却跌至 2020 年 1 月以来的最低水平。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798712750,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "比特币 ETF 在 2026 年倒数第二个交易日吸引了 5300 万美元的资金流入",
+      "summary": "美国现货比特币 ETF 有望迎来自 2024 年推出以来的第一年净流出，今年迄今投资者已撤资 73.4 亿美元。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798706309,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "以美国国家安全局为首的美国机构呼吁紧急进行后量子升级，因为旧的加密技术面临更快的淘汰",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "datetime": 1798702155,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "尽管美国国家安全局警告，比特币开发者仍支持 Waystone 妥协",
+      "summary": "Matt Corallo 表示，新的比特币钱包应避免仅仅依赖 secp256k1，即使修订后的 Waystone 提案允许将其作为独立选项。",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "datetime": 1798693747,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "比特币突破 51,000 美元，ZEC 和 DASH 抢尽风头",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "datetime": 1798691991,
+      "category": "crypto",
+      "related": ""
+    },
+    {
+      "headline": "KuCoin Web3钱包通过Polymarket整合扩展其生态系统接入",
+      "summary": "新的集成将用户与现实世界的事件市场、市场信号和新兴叙事在一个钱包体验中连接起来特克斯和凯科斯群岛普罗维登夏莱斯，2026 年 6 月 8 日 /美通社/ — KuCoin Web3 钱包今天宣布与 Polymarket 集成，扩大其作为一站式服务提供商的角色。",
+      "source": "Cryptocurrency News",
+      "url": "https://cryptocurrencynews.com/crypto/kucoin-web3-wallet-expands-its-ecosystem-access-through-polymarket-integration/",
+      "datetime": 1798690324,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "随着 3.5 亿美元的 BTC 空头清算，比特币一度突破 5.1 万美元",
       "summary": "比特币周四早些时候的上涨是在量子安全的发展和美联储鹰派会议纪要的背景下出现的。",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "datetime": 1798683245,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "开发商放弃量子计划中的分歧规则，比特币测试 50,000 美元",
-      "summary": "<p dir=\"ltr\">开发商之间分歧的缩小消除了比特币的一个不确定性来源，但空头回补使得后期的上涨成为一个薄弱的信念指标。保持在 50,000 美元上方（本月多次限制反弹的水平）将是更强有力的证据。 Coinbase、策略及上市",
-      "source": "Forexlive",
-      "url": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
-      "datetime": 1798678471,
       "category": "crypto",
       "related": ""
     },
@@ -517,7 +562,7 @@
       "related": ""
     },
     {
-      "headline": "比特币开发者更新最初的 Waystone 量子升级提案，“大致共识”即将到来",
+      "headline": "比特币开发者更新了最初的 Waystone 量子升级提案，“大致共识”即将到来",
       "summary": "",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
@@ -695,51 +740,6 @@
       "datetime": 1798635780,
       "category": "crypto",
       "related": ""
-    },
-    {
-      "headline": "Bittensor 创始人承诺在 TAO 遭受 3600 万美元黑客攻击后赔偿用户",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "datetime": 1798635661,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "特朗普的古巴袭击增加了卢比奥2028年的赌注",
-      "summary": "由于伊朗战争、共和党中期选举失利以及唐纳德·特朗普 MAGA 运动内部的分歧，JD Vance 在 2028 年总统选举中的民意调查领先优势已经缩小。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "datetime": 1798632001,
-      "category": "top news",
-      "related": ""
-    },
-    {
-      "headline": "随着纳税期限临近，加密货币交易所警告欧洲用户交易和提款限制",
-      "summary": "",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "datetime": 1798631726,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "Coinbase 高管将另外 10 亿美元的比特币与中本聪联系起来",
-      "summary": "Coinbase 总监 Conor Grogan 分析了比特币最早的挖矿活动，并确定了另外 20,800 个 BTC 可能属于中本聪。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798631063,
-      "category": "crypto",
-      "related": ""
-    },
-    {
-      "headline": "2027 年加密货币可以通过三种方式加深与华尔街的联系",
-      "summary": "代币化金融资产、机构比特币投资和作为新金融数据工具出现的预测市场是可能影响该行业在 2027 年采用的一些加密货币趋势。",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "datetime": 1798628400,
-      "category": "crypto",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -783,39 +783,39 @@
     }
   ],
   "btc_score": {
-    "score": 43.7,
-    "level": "偏恐慌",
-    "suggestion": "市场偏冷，可适度布局",
-    "daily_score": 14.2,
-    "weekly_score": 29.5,
-    "btc_price": 50842.1,
+    "score": 22.8,
+    "level": "恐慌",
+    "suggestion": "市场低估，适合分批建仓或加仓",
+    "daily_score": 8.3,
+    "weekly_score": 14.5,
+    "btc_price": 51090.1,
     "fear_greed": 14,
     "indicators": [
       {
         "name": "AHR999",
-        "value": null,
-        "score": 0,
+        "value": 0.2024,
+        "score": 7,
         "weight": 10,
         "group": "daily"
       },
       {
         "name": "ETF 每日净流入",
-        "value": null,
-        "score": 0,
+        "value": 53145057.92,
+        "score": 54,
         "weight": 9,
         "group": "daily"
       },
       {
         "name": "Funding Rate",
         "value": null,
-        "score": 0,
+        "score": null,
         "weight": 5,
         "group": "daily"
       },
       {
         "name": "币安 BTC 合约多空账户比",
         "value": null,
-        "score": 0,
+        "score": null,
         "weight": 3,
         "group": "daily"
       },
@@ -828,64 +828,64 @@
       },
       {
         "name": "LTH-MVRV",
-        "value": null,
-        "score": 0,
+        "value": 1.0717028,
+        "score": 19,
         "weight": 12,
         "group": "weekly"
       },
       {
         "name": "NUPL",
-        "value": null,
-        "score": 0,
+        "value": 0.006865,
+        "score": 26,
         "weight": 11,
         "group": "weekly"
       },
       {
         "name": "LTH-SOPR",
-        "value": null,
-        "score": 0,
+        "value": 0.76885664,
+        "score": 6,
         "weight": 9,
         "group": "weekly"
       },
       {
         "name": "STH-SOPR",
-        "value": null,
-        "score": 0,
+        "value": 0.9965884,
+        "score": 47,
         "weight": 8,
         "group": "weekly"
       },
       {
         "name": "LTH 持有者占比",
-        "value": null,
-        "score": 0,
+        "value": 71.2,
+        "score": 19,
         "weight": 7,
         "group": "weekly"
       },
       {
         "name": "365日均线倍数",
-        "value": 0.71,
-        "score": 14,
+        "value": 0.72,
+        "score": 15,
         "weight": 6,
         "group": "weekly"
       },
       {
         "name": "200周均线倍数",
-        "value": null,
-        "score": 0,
+        "value": 0.74,
+        "score": 8,
         "weight": 6,
         "group": "weekly"
       },
       {
         "name": "周线 RSI",
-        "value": 33.5,
+        "value": 33.9,
         "score": 23,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -72.3,
-        "score": 25,
+        "value": -51.6,
+        "score": 31,
         "weight": 4,
         "group": "weekly"
       }
@@ -1000,14 +1000,14 @@
         "text": "Did you forget? Still the only chart that matters https://t.co/CTAeZEDbic",
         "url": "https://x.com/cburniske/status/2138397621714837697",
         "time": "Wed Dec 30 22:11:37 +0000 2026",
-        "likes": 321,
-        "retweets": 34
+        "likes": 423,
+        "retweets": 36
       },
       {
         "text": "I like how the coins are moving. Could be setting up like 2022, which had a rough end to the year, but then was explosive to open 2023, with $BTC up almost 50% in January alone. https://t.co/ZPuLxuOUPn",
         "url": "https://x.com/cburniske/status/2136927868894822808",
         "time": "Sat Dec 26 20:51:20 +0000 2026",
-        "likes": 1423,
+        "likes": 1422,
         "retweets": 94
       },
       {
@@ -1021,7 +1021,7 @@
         "text": "In 2017 a wise man told me: “When you think it’s over, it’ll just be getting started.”\n\nI think we’ll reflect upon 2026 as such a period for blockchains.",
         "url": "https://x.com/cburniske/status/2109304969421840737",
         "time": "Sun Oct 11 15:27:48 +0000 2026",
-        "likes": 2146,
+        "likes": 2145,
         "retweets": 203
       }
     ],
@@ -1058,7 +1058,7 @@
         "text": "fwiw, im in the process of doing the exact opposite - converting all my ai single stocks to the s&amp;p500.\n\nim as bullish on ai as anyone, but there's a serious chance that in 5 years\n\n- the vast majority of the value created flows to end users, not the ai companies.\n\n- the ai",
         "url": "https://x.com/QwQiao/status/2136193264420037104",
         "time": "Thu Dec 24 20:12:17 +0000 2026",
-        "likes": 1185,
+        "likes": 1184,
         "retweets": 36
       }
     ],
@@ -1067,35 +1067,35 @@
         "text": "Over the last 30 trading days, Bitcoin fell 24% while Stretch ($STRC) rose 0.5%, before dividends. STRC closed December 30 at $99.21, its highest close of the period. That's the difference between Digital Capital and Digital Credit. https://t.co/Io1lWFbSRn",
         "url": "https://x.com/saylor/status/2138383479155069167",
         "time": "Wed Dec 30 21:15:25 +0000 2026",
-        "likes": 2549,
-        "retweets": 208
+        "likes": 3437,
+        "retweets": 276
       },
       {
         "text": "I hope AI gives us warp drives, time machines, teleporters, and quantum computers. I’m not holding my breath.",
         "url": "https://x.com/saylor/status/2138297789599936755",
         "time": "Wed Dec 30 15:34:55 +0000 2026",
-        "likes": 5134,
-        "retweets": 303
+        "likes": 5697,
+        "retweets": 322
       },
       {
         "text": "Everybody Wants a Bitcoin 🟠 https://t.co/XWIyqXycOn",
         "url": "https://x.com/saylor/status/2137909498056466525",
         "time": "Tue Dec 29 13:51:59 +0000 2026",
-        "likes": 4853,
-        "retweets": 497
+        "likes": 4960,
+        "retweets": 508
       },
       {
         "text": "Credit is supposed to pay you for the risk you take. Over the past year, none of these seven credit ETFs beat simply holding T-bills, and five lost money. $STRC had the best return at 11.2%, the highest yield and the only positive Sharpe ratio. Stretch paid you for the risk. https://t.co/9QvePoSKCW",
         "url": "https://x.com/saylor/status/2137686956645700033",
         "time": "Mon Dec 28 23:07:41 +0000 2026",
-        "likes": 3207,
+        "likes": 3214,
         "retweets": 297
       },
       {
         "text": "$STRC has the highest yield of the 20 largest preferreds on U.S. exchanges, at 12.2%. The next highest is 9.8%. The list includes Meta, Alphabet, Boeing and JPMorgan Chase. https://t.co/jtHOy3qtFf",
         "url": "https://x.com/saylor/status/2137617740768715038",
         "time": "Mon Dec 28 18:32:39 +0000 2026",
-        "likes": 2244,
+        "likes": 2250,
         "retweets": 211
       }
     ],
@@ -1140,69 +1140,81 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "为什么 Akamai Technologies 股票周三成为赢家",
-        "url": "https://finnhub.io/api/news?id=6d81f0a25eefcdfccde0af40b8b83cea290bf1a7aaad3c3915ec91023863647a",
-        "datetime": 1798681588,
+        "headline": "现在用 5,000 美元购买最好的股息股票之一是什么？",
+        "url": "https://finnhub.io/api/news?id=4f419d6ebaa9a92656d3927420b92f2181b92bcafd7e337340e0197e575b645e",
+        "datetime": 1798709161,
         "source": "Yahoo"
       },
       {
-        "headline": "尽管收入下降，英伟达相关股票仍触及 52 周新高",
-        "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
-        "datetime": 1798681020,
+        "headline": "2028 年 Nvidia 股票会走向何方？",
+        "url": "https://finnhub.io/api/news?id=95ca367f981a83b0af9d25a991e283ff5d3d17ef8cfe678a1ebb42a85fa8772c",
+        "datetime": 1798709161,
         "source": "Yahoo"
       },
       {
-        "headline": "英伟达 (NVDA) 首席执行官黄仁勋将向国会介绍人工智能什么内容？",
-        "url": "https://finnhub.io/api/news?id=228c35944d9fcf22dad109b02b536442768a99832b2a93067b63a6dd86f9fca6",
-        "datetime": 1798679364,
+        "headline": "2026 年即将结束，新芯片限制和 Gemini AI 黑客攻击让科技投资者保持警惕",
+        "url": "https://finnhub.io/api/news?id=03ca560acc04c8da9f2b9caa1913c9218d3f9002f7d9d3bdc8c2eb68a172c890",
+        "datetime": 1798708656,
         "source": "Yahoo"
       },
       {
-        "headline": "LG 电子将在 CES 2027 上推出 LG ONSPIRE，将人工智能置于车辆核心",
-        "url": "https://finnhub.io/api/news?id=f803e1ffd35bfaf7a60708c273a2fcd435b45092c02a08e3f26b6b5b74339b74",
-        "datetime": 1798678800,
+        "headline": "从 1 月 5 日开始，Anthropic 股票最多可出售 3.03 亿股。以下是该股在 12 月批次后的表现。",
+        "url": "https://finnhub.io/api/news?id=b2af76e9bb842a4410eb4f69b4eb1f416d93c84990b98bad2b918ea09ce7b5f6",
+        "datetime": 1798707482,
         "source": "Yahoo"
       },
       {
-        "headline": "埃隆·马斯克 (Elon Musk) 的 Nvidia 帖子忽略了 2027 年股票重大警告",
-        "url": "https://finnhub.io/api/news?id=ba1f59eec3476a10a5d94e52cab26eb75d7d824abe25b9aef084e02498992ae3",
-        "datetime": 1798677420,
+        "headline": "Nvidia 的业务实力、特朗普的支持和不断增加的调查——华尔街 2027 年目标价格存在 167% 的鸿沟",
+        "url": "https://finnhub.io/api/news?id=8b35afc3b40509a0601312903a58bc0595aae47c1cc322194c75667144a25ced",
+        "datetime": 1798705875,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
       {
-        "headline": "为什么 Akamai Technologies 股票周三成为赢家",
-        "url": "https://finnhub.io/api/news?id=6d81f0a25eefcdfccde0af40b8b83cea290bf1a7aaad3c3915ec91023863647a",
-        "datetime": 1798681588,
+        "headline": "市场热议：类似谷歌的黑客攻击以人为目标",
+        "url": "https://finnhub.io/api/news?id=95192400975ae35ab393214e1b206a8e8fb295ef51c33a3b66842712b7f72a6d",
+        "datetime": 1798709077,
         "source": "Yahoo"
       },
       {
-        "headline": "尽管收入下降，英伟达相关股票仍触及 52 周新高",
-        "url": "https://finnhub.io/api/news?id=7a6e31575d27b2d6681cc37190fe4c336f4ed22c17bda87c1018000b2d59a7de",
-        "datetime": 1798681020,
+        "headline": "2026 年即将结束，新芯片限制和 Gemini AI 黑客攻击让科技投资者保持警惕",
+        "url": "https://finnhub.io/api/news?id=03ca560acc04c8da9f2b9caa1913c9218d3f9002f7d9d3bdc8c2eb68a172c890",
+        "datetime": 1798708656,
         "source": "Yahoo"
       },
       {
-        "headline": "为什么 Fervo Energy 股价 17 美元并不划算",
-        "url": "https://finnhub.io/api/news?id=454b0fc8286a15f2896ecd833c04f42d649a7cdfbe2b645a0b7e1f08eca4bc41",
-        "datetime": 1798679664,
+        "headline": "在攻击者从 2 个 Gemini 模型复制代码后，您应该出售 Alphabet 股票吗？",
+        "url": "https://finnhub.io/api/news?id=29c6633d639d8f472c29d615991d9f14124890ee22f2a0d7209f5b2882198c5d",
+        "datetime": 1798691282,
         "source": "Yahoo"
       },
       {
-        "headline": "LG 电子将在 CES 2027 上推出 LG ONSPIRE，将人工智能置于车辆核心",
-        "url": "https://finnhub.io/api/news?id=f803e1ffd35bfaf7a60708c273a2fcd435b45092c02a08e3f26b6b5b74339b74",
-        "datetime": 1798678800,
+        "headline": "谷歌将上诉，因为加州打击令人上瘾的社交媒体功能清除了法律障碍：报告（已更新）",
+        "url": "https://finnhub.io/api/news?id=f38806c85306c6538f030d2679853de17ba140b5e992a3e85149a5de70decaba",
+        "datetime": 1798690714,
         "source": "Yahoo"
       },
       {
-        "headline": "为什么 Rubrik 股票周三压垮市场",
-        "url": "https://finnhub.io/api/news?id=3f6713e066c3848eb56cd24a403e9dc9d0f6dc90b340b0dc84003b38b1cc48c2",
-        "datetime": 1798677425,
+        "headline": "Gen Digital (GEN) 股价创历史新高，开辟新天地",
+        "url": "https://finnhub.io/api/news?id=d3a8e9eb597161324d0562007d674dee87236948ff0962049575b0c5eb455626",
+        "datetime": 1798690004,
         "source": "Yahoo"
       }
     ],
     "TSLA": [
+      {
+        "headline": "杰夫·贝佐斯支持的特斯拉竞争对手给买家带来了 2027 年 7 月的问题",
+        "url": "https://finnhub.io/api/news?id=385ef56ce728853695e75939a45068a0b60a05e788d11ee32fe6812299efcc1a",
+        "datetime": 1798691580,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "“我切断了他们的联系”：埃隆·马斯克称特斯拉和 SpaceX 因“受污染数据”而失去了人类访问权限，但几天之内就恢复了",
+        "url": "https://finnhub.io/api/news?id=44d791c919af3c7106f347b71ac73d5c571881d18c17a8612162ef28b8fe5861",
+        "datetime": 1798685041,
+        "source": "Yahoo"
+      },
       {
         "headline": "埃隆·马斯克 (Elon Musk) 的 Nvidia 帖子忽略了 2027 年股票重大警告",
         "url": "https://finnhub.io/api/news?id=ba1f59eec3476a10a5d94e52cab26eb75d7d824abe25b9aef084e02498992ae3",
@@ -1219,18 +1231,6 @@
         "headline": "特斯拉的时机不佳：其门把手探测器现已覆盖 5 款车型的 370 万辆汽车",
         "url": "https://finnhub.io/api/news?id=f5b577ebc1f13fa559f346fe50ddbaaeaf5fa43351be6bb178939bf5c88ab2f4",
         "datetime": 1798673788,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "2026 年股市最大输家可能成为 2027 年股市赢家。这里有 3 个值得关注的地方。",
-        "url": "https://finnhub.io/api/news?id=2600a106464fb121300d2d43a7e27c868cc78bf0ebd27c25c316bb11d29d24e3",
-        "datetime": 1798672861,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "马斯克：太阳能驱动的人工智能可能“比人类强大四万亿倍” SpaceX 的估值取决于将其送入轨道",
-        "url": "https://finnhub.io/api/news?id=87c35a62687dded43fc35416bf1a6af447407f469d93ff6bd16d40046c54d6b5",
-        "datetime": 1798672839,
         "source": "Yahoo"
       }
     ],
@@ -1276,33 +1276,33 @@
     ],
     "BTC": [
       {
-        "headline": "随着 3.5 亿美元的 BTC 空头清算，比特币一度突破 5.1 万美元",
-        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1798683245,
+        "headline": "比特币活跃地址一周内下降 11% 至 2019 年以来最低",
+        "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1798712750,
         "source": "Cointelegraph"
       },
       {
-        "headline": "开发商放弃量子计划中的分歧规则，比特币测试 50,000 美元",
-        "url": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
-        "datetime": 1798678471,
-        "source": "Forexlive"
+        "headline": "比特币 ETF 在 2026 年倒数第二个交易日吸引了 5300 万美元的资金流入",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1798706309,
+        "source": "Cointelegraph"
       },
       {
-        "headline": "比特币开发者更新最初的 Waystone 量子升级提案，“大致共识”即将到来",
-        "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-        "datetime": 1798666983,
+        "headline": "尽管美国国家安全局警告，比特币开发者仍支持 Waystone 妥协",
+        "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1798693747,
+        "source": "Cointelegraph"
+      },
+      {
+        "headline": "比特币突破 51,000 美元，ZEC 和 DASH 抢尽风头",
+        "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+        "datetime": 1798691991,
         "source": "CoinDesk"
       },
       {
-        "headline": "为什么 Coinbase 可能需要一个新的比特币永续票据清算所",
-        "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1798647692,
-        "source": "Cointelegraph"
-      },
-      {
-        "headline": "市场等待美联储会议纪要，比特币价格测试 4.9 万美元",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "datetime": 1798646341,
+        "headline": "随着 3.5 亿美元的 BTC 空头清算，比特币一度突破 5.1 万美元",
+        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "datetime": 1798683245,
         "source": "Cointelegraph"
       }
     ],
@@ -1368,7 +1368,7 @@
         "source": "CoinDesk"
       },
       {
-        "headline": "最近，一个在 ' 运营的第三方网桥被黑客入侵的消息引起了各方的关注。这不是“官方”狗狗币/以太坊桥；因为不存在这样的事情。站点 l",
+        "headline": "最近，一个在 ' 运营的第三方网桥被黑客攻击的消息引起了各方的关注。这不是“官方”狗狗币/以太坊桥；因为不存在这样的事情。站点 l",
         "url": "https://x.com/dogecoin/status/2135613073058890111",
         "datetime": 1798004809,
         "source": "@dogecoin"
@@ -1415,7 +1415,7 @@
         "source": "@NEARProtocol"
       },
       {
-        "headline": "私人人工智能不再是一个利基市场。\n\n过去 30 天内，NEAR AI Cloud 上 95% 的使用是可验证的机密推理。 \n\n这就是用户拥有的人工智能的样子。",
+        "headline": "私人人工智能不再是一个利基市场。\n\n过去 30 天内，NEAR AI Cloud 上 95% 的使用都是可验证的机密推理。 \n\n这就是用户拥有的人工智能的样子。",
         "url": "https://x.com/NEARProtocol/status/2138375824004800806",
         "datetime": 1798663500,
         "source": "@NEARProtocol"
