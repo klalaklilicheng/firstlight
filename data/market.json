@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:03:44.389Z",
+  "updated_at": "2027-01-02T04:15:16.689Z",
   "stocks": [
     {
       "symbol": "VOO",
@@ -65,63 +65,63 @@
   "crypto": [
     {
       "symbol": "BTC",
-      "price": 47489,
-      "change_pct": -4.01
+      "price": 47154,
+      "change_pct": -4.13
     },
     {
       "symbol": "ETH",
-      "price": 1559.4,
-      "change_pct": -2.73
+      "price": 1539.9,
+      "change_pct": -3.19
     },
     {
       "symbol": "SOL",
-      "price": 58.88,
-      "change_pct": -1.86
+      "price": 57.92,
+      "change_pct": -3.31
     },
     {
       "symbol": "HYPE",
-      "price": 71.14,
-      "change_pct": 1.35
+      "price": 68.76,
+      "change_pct": -1.97
     },
     {
       "symbol": "ZEC",
-      "price": 997.06,
-      "change_pct": -1.75
+      "price": 954.11,
+      "change_pct": -5.35
     },
     {
       "symbol": "TAO",
-      "price": 143.84,
-      "change_pct": -8.21
+      "price": 148.06,
+      "change_pct": -4.42
     },
     {
       "symbol": "SKY",
-      "price": 972.5,
-      "change_pct": 1.09
+      "price": 957.42,
+      "change_pct": -2.04
     },
     {
       "symbol": "AAVE",
-      "price": 92.45,
-      "change_pct": -2.46
+      "price": 90.88,
+      "change_pct": -3.13
     },
     {
       "symbol": "BNB",
-      "price": 450.56,
-      "change_pct": -2.78
+      "price": 447.63,
+      "change_pct": -3.65
     },
     {
       "symbol": "NEAR",
-      "price": 2.57,
-      "change_pct": 1.99
+      "price": 2.56,
+      "change_pct": 2.2
     },
     {
       "symbol": "DOGE",
-      "price": 0.04371981,
-      "change_pct": -5.58
+      "price": 0.04377639,
+      "change_pct": -4.93
     },
     {
       "symbol": "SPACEX",
-      "price": 128.9,
-      "change_pct": -0.44
+      "price": 127.17,
+      "change_pct": -2.1
     }
   ],
   "earnings": {
@@ -472,6 +472,15 @@
   },
   "news": [
     {
+      "headline": "随着美国对伊朗发动新的攻击，比特币跌至 47,000 美元",
+      "summary": "",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "datetime": 1798856708,
+      "category": "crypto",
+      "related": ""
+    },
+    {
       "headline": "特朗普考虑实施重大军事打击，英国从伊朗撤回使馆工作人员",
       "summary": "一名美国官员告诉 Axios，唐纳德·特朗普总统预计将于周五会见他的国家安全团队，讨论伊朗问题。",
       "source": "CNBC",
@@ -731,15 +740,6 @@
       "datetime": 1798690324,
       "category": "crypto",
       "related": ""
-    },
-    {
-      "headline": "从谷歌到三星：跟踪网络攻击、网络中断",
-      "summary": "从银行到能源、健康和云计算等行业都受到了影响，一些重要系统在没有受到攻击的情况下就瘫痪了",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
-      "datetime": 1798688538,
-      "category": "top news",
-      "related": ""
     }
   ],
   "ipo_watch": [
@@ -777,17 +777,17 @@
     }
   ],
   "btc_score": {
-    "score": 24.7,
+    "score": 23.2,
     "level": "恐慌",
     "suggestion": "市场低估，适合分批建仓或加仓",
-    "daily_score": 10.9,
-    "weekly_score": 13.8,
-    "btc_price": 47487.2,
-    "fear_greed": 14,
+    "daily_score": 10.7,
+    "weekly_score": 12.5,
+    "btc_price": 47195.5,
+    "fear_greed": 13,
     "indicators": [
       {
         "name": "AHR999",
-        "value": 0.1753,
+        "value": 0.1737,
         "score": 6,
         "weight": 10,
         "group": "daily"
@@ -801,56 +801,56 @@
       },
       {
         "name": "Funding Rate (OKX)",
-        "value": 0.002252,
-        "score": 46,
+        "value": -0.003937,
+        "score": 43,
         "weight": 5,
         "group": "daily"
       },
       {
         "name": "BTC 合约多空账户比 (OKX)",
-        "value": 2.094911398906703,
+        "value": 2.238711323298954,
         "score": 100,
         "weight": 3,
         "group": "daily"
       },
       {
         "name": "恐惧贪婪指数",
-        "value": 14,
-        "score": 14,
+        "value": 13,
+        "score": 13,
         "weight": 5,
         "group": "daily"
       },
       {
         "name": "LTH-MVRV",
-        "value": 1.0620426,
-        "score": 19,
+        "value": 1.0222251,
+        "score": 17,
         "weight": 12,
         "group": "weekly"
       },
       {
         "name": "NUPL",
-        "value": -0.002045,
-        "score": 25,
+        "value": -0.04067,
+        "score": 21,
         "weight": 11,
         "group": "weekly"
       },
       {
         "name": "LTH-SOPR",
-        "value": 0.6679951,
+        "value": 0.6949918,
         "score": 4,
         "weight": 9,
         "group": "weekly"
       },
       {
         "name": "STH-SOPR",
-        "value": 1.0010892,
-        "score": 51,
+        "value": 0.9962631,
+        "score": 46,
         "weight": 8,
         "group": "weekly"
       },
       {
         "name": "LTH 持有者占比",
-        "value": 71.2,
+        "value": 71.3,
         "score": 19,
         "weight": 7,
         "group": "weekly"
@@ -871,15 +871,15 @@
       },
       {
         "name": "周线 RSI",
-        "value": 30.2,
+        "value": 30.1,
         "score": 17,
         "weight": 5,
         "group": "weekly"
       },
       {
         "name": "成交量变化",
-        "value": -62.8,
-        "score": 28,
+        "value": -85.3,
+        "score": 22,
         "weight": 4,
         "group": "weekly"
       }
@@ -994,7 +994,7 @@
         "text": "Did you forget? Still the only chart that matters https://t.co/CTAeZEDbic",
         "url": "https://x.com/cburniske/status/2138397621714837697",
         "time": "Wed Dec 30 22:11:37 +0000 2026",
-        "likes": 484,
+        "likes": 485,
         "retweets": 39
       },
       {
@@ -1015,7 +1015,7 @@
         "text": "In 2017 a wise man told me: “When you think it’s over, it’ll just be getting started.”\n\nI think we’ll reflect upon 2026 as such a period for blockchains.",
         "url": "https://x.com/cburniske/status/2109304969421840737",
         "time": "Sun Oct 11 15:27:48 +0000 2026",
-        "likes": 2145,
+        "likes": 2146,
         "retweets": 203
       }
     ],
@@ -1024,8 +1024,8 @@
         "text": "Happy New Year!\n\nZcash is encrypted money for the world, and its story deserves to be told properly.\n\nSo @robustus and I built ZEC Desk, everything investors should know about Zcash: the thesis, the critiques, the history, the data, the PQAI roadmap, and much more.",
         "url": "https://x.com/QwQiao/status/2139025533014839543",
         "time": "Fri Jan 01 15:46:42 +0000 2027",
-        "likes": 532,
-        "retweets": 99
+        "likes": 611,
+        "retweets": 112
       },
       {
         "text": "devoured 4,000 calories at dinner with friends and family. half a bottle of whiskey not included (~probably 1,000 more)\n\nlife is good. no one has ai psychosis in this house. broke a few things.\n\nmerry christmas all https://t.co/m6rnZuevyw",
@@ -1061,35 +1061,35 @@
         "text": "Stretch ($STRC) won the Triple Crown in 2026, returning 12.3% with dividends and beating every Digital Credit peer, every credit ETF benchmark and every asset class we track, including real estate, the Nasdaq 100, the S&amp;P 500, bonds, gold and Bitcoin. Happy New Year. https://t.co/FaKYxKVhfs",
         "url": "https://x.com/saylor/status/2138749001256050808",
         "time": "Thu Dec 31 21:27:52 +0000 2026",
-        "likes": 3601,
-        "retweets": 360
+        "likes": 3729,
+        "retweets": 371
       },
       {
         "text": "I buy Bitcoin on every floor. https://t.co/SZpx07IGku",
         "url": "https://x.com/saylor/status/2138701919799701858",
         "time": "Thu Dec 31 18:20:47 +0000 2026",
-        "likes": 6057,
-        "retweets": 476
+        "likes": 6437,
+        "retweets": 497
       },
       {
         "text": "What if every day were payday? $STRC https://t.co/5npUAkhWx6",
         "url": "https://x.com/saylor/status/2138653257073336432",
         "time": "Thu Dec 31 15:07:25 +0000 2026",
-        "likes": 2503,
-        "retweets": 206
+        "likes": 2540,
+        "retweets": 213
       },
       {
         "text": "Over the last 30 trading days, Bitcoin fell 24% while Stretch ($STRC) rose 0.5%, before dividends. STRC closed December 30 at $99.21, its highest close of the period. That's the difference between Digital Capital and Digital Credit. https://t.co/Io1lWFbSRn",
         "url": "https://x.com/saylor/status/2138383479155069167",
         "time": "Wed Dec 30 21:15:25 +0000 2026",
-        "likes": 4503,
+        "likes": 4507,
         "retweets": 386
       },
       {
         "text": "I hope AI gives us warp drives, time machines, teleporters, and quantum computers. I’m not holding my breath.",
         "url": "https://x.com/saylor/status/2138297789599936755",
         "time": "Wed Dec 30 15:34:55 +0000 2026",
-        "likes": 6840,
+        "likes": 6843,
         "retweets": 376
       }
     ],
@@ -1134,37 +1134,49 @@
   "portfolio_news": {
     "NVDA": [
       {
-        "headline": "预测：到 2027 年底，今天对 IonQ 的 1,000 美元投资将价值如此之多（在最佳情况下）",
-        "url": "https://finnhub.io/api/news?id=4746a5c7c7a5d9ebdf29eb51f517d8fab193cbdce34604938012af501c39fafd",
-        "datetime": 1798839301,
+        "headline": "Nvidia 预计 2026 年将下跌 28%。以下是历史对下跌一年后的一年的评价。 （提示：现在是明智的购买时机）",
+        "url": "https://finnhub.io/api/news?id=721528cb828ad121568c3f70feb34719e4b8ab02b8efefdbbdf8ae5492198288",
+        "datetime": 1798860002,
         "source": "Yahoo"
       },
       {
-        "headline": "沃伦·巴菲特的投资理念可以给 2027 年的股票买家带来什么启示",
-        "url": "https://finnhub.io/api/news?id=85d7c23491f333b8046e337b1e6b4b0113c2aab2a7accc2ef7b6a914809d5941",
-        "datetime": 1798839301,
+        "headline": "Cathie Wood 抛售 Nvidia 股票，押注 2026 年 10 亿美元科技股",
+        "url": "https://finnhub.io/api/news?id=169993dd14dbc57833e97d4499f23cbee7dfb05b5325cc544af72b4edfc38758",
+        "datetime": 1798856220,
         "source": "Yahoo"
       },
       {
-        "headline": "2只可以帮助你致富的量子计算股票",
-        "url": "https://finnhub.io/api/news?id=20a401fc13737268e2e133ffa2efa3248c81deae16025f3e8cf94ad57232581d",
-        "datetime": 1798833002,
+        "headline": "微软、好市多和美光已经几十年没有进行过股票分割了。这是我认为第一个的。",
+        "url": "https://finnhub.io/api/news?id=8503154772fb31be8326410535d9d552022963867901f4bc51c4bb004d1083a7",
+        "datetime": 1798854061,
         "source": "Yahoo"
       },
       {
-        "headline": "2026 年表现最差的“七大”股票可能成为 2027 年表现最好的股票",
-        "url": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333",
-        "datetime": 1798830901,
+        "headline": "通货膨胀正在加剧。退休人员在 2027 年保护收入的 3 种方法。",
+        "url": "https://finnhub.io/api/news?id=39d33927b52f0b5027f03e8b653ff907b7088fe316306d787872604828ac925b",
+        "datetime": 1798849682,
         "source": "Yahoo"
       },
       {
-        "headline": "2027 年如何投资稀土：需要了解的 3 只股票",
-        "url": "https://finnhub.io/api/news?id=1b368a408847f5d245c614c8728b54eabcced78177ba2b4685e4a3acd2cbbf92",
-        "datetime": 1798830301,
+        "headline": "税收斗争后 NVIDIA 股票和加州科技股 ముగ",
+        "url": "https://finnhub.io/api/news?id=7fc2aa79478b393188c9c8dea8351d8b62fe6a782aad7b579e46f4f1f52eda51",
+        "datetime": 1798848751,
         "source": "Yahoo"
       }
     ],
     "GOOG": [
+      {
+        "headline": "Hochul 给 OpenAI、谷歌和马斯克的 SpaceX 72 小时的时间来报告人工智能灾难，但大多数法律的触发因素都要求首先造成损害",
+        "url": "https://finnhub.io/api/news?id=47852046b8348aaa59bcd937b96c68a3eb1c4b3bd2b7eb38e798de54a2ccc0b8",
+        "datetime": 1798843020,
+        "source": "Yahoo"
+      },
+      {
+        "headline": "PFF 收费 0.45%，收益率约为 6.4%。 Global X 的优先股 ETF 收费为 0.23%，收益率约为 7.3%",
+        "url": "https://finnhub.io/api/news?id=da290224bb5857220908e5bf832b4c647cd1c387cf4864fd0378f607b9032e1d",
+        "datetime": 1798842809,
+        "source": "Yahoo"
+      },
       {
         "headline": "道琼斯指数在 2020 年淘汰了埃克森美孚，在 2026 年淘汰了 Verizon。两者都击败了他们的替代者",
         "url": "https://finnhub.io/api/news?id=93e32a6120bff7c028e235d68453bcfaaf8d2575bf76f24cbc7f9571c853f399",
@@ -1181,18 +1193,6 @@
         "headline": "Oracle 与 Alphabet：未来 3 年更值得拥有哪只 AI 云股票？",
         "url": "https://finnhub.io/api/news?id=c6d7d6ab3899cf361031e38bcdae3c4fa64f98fc9f84f7531b0e3eeae25e9e88",
         "datetime": 1798831203,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "2026 年表现最差的“七大”股票可能成为 2027 年表现最好的股票",
-        "url": "https://finnhub.io/api/news?id=6e97db5bccdaca91be6dadad9e714448572ad36406df693e873a17709c540333",
-        "datetime": 1798830901,
-        "source": "Yahoo"
-      },
-      {
-        "headline": "AppLovin 与 Reddit：看看 2027 年哪种成长型股票更值得购买",
-        "url": "https://finnhub.io/api/news?id=de8fc5514ad757a38f3e3168f876c88c2fc6746bc2574ada8735e5b364d9870d",
-        "datetime": 1798828833,
         "source": "Yahoo"
       }
     ],
@@ -1230,6 +1230,12 @@
     ],
     "CRCL": [
       {
+        "headline": "Cathie Wood 刚刚通过 3 个 ARK 基金购买了 800 万美元的 Circle Internet",
+        "url": "https://finnhub.io/api/news?id=3bd93085641ab418f7121a46e4af5b0cec93e5117baf6bf5b720ba2919a1de88",
+        "datetime": 1798806832,
+        "source": "Yahoo"
+      },
+      {
         "headline": "可能影响 2027 年的 6 个加密项目——从华尔街资产到人工智能支付",
         "url": "https://finnhub.io/api/news?id=d1568fdcf7a1c38aaa35269ade50abaa4dfd7d3a2d3563749b7cddf0aac37e38",
         "datetime": 1798801336,
@@ -1252,12 +1258,6 @@
         "url": "https://finnhub.io/api/news?id=daeb9a228af462c25da2562fa5046fe6b105e38ab7885a8d375e402891fda26d",
         "datetime": 1798711373,
         "source": "SeekingAlpha"
-      },
-      {
-        "headline": "Circle Internet vs. Strategy：哪种加密货币业务的收入趋势更好？",
-        "url": "https://finnhub.io/api/news?id=6d93b9bad52433a67a348976c68d92e210493df97b43f0bf1a94f93513af3c1d",
-        "datetime": 1798659720,
-        "source": "Yahoo"
       }
     ],
     "LKNCY": [
@@ -1282,6 +1282,12 @@
     ],
     "BTC": [
       {
+        "headline": "随着美国对伊朗发动新的攻击，比特币跌至 47,000 美元",
+        "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+        "datetime": 1798856708,
+        "source": "CoinDesk"
+      },
+      {
         "headline": "随着人工智能重塑行业，比特币挖矿难度首次出现年度下降",
         "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1798820053,
@@ -1304,12 +1310,6 @@
         "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "datetime": 1798738321,
         "source": "Cointelegraph"
-      },
-      {
-        "headline": "“除夕大屠杀”：债券市场崩溃，打击比特币，特朗普批准铜关税，考虑伊朗罢工",
-        "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-        "datetime": 1798732966,
-        "source": "CoinDesk"
       }
     ],
     "ETH": [
